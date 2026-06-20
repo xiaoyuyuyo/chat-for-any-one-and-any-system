@@ -1,0 +1,1423 @@
+info: 2026-06-20 16:41:03.8705937 +08:00 Saturday L Microsoft.AspNetCore.DataProtection.KeyManagement.XmlKeyManager[63] #2
+      User profile is available. Using 'C:\Users\35029\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+info: 2026-06-20 16:41:04.1395001 +08:00 Saturday L Chat.Server.Worker[0] #11
+      服务已启动 - REST API:5002 | WebSocket:5003
+info: 2026-06-20 16:41:04.1449896 +08:00 Saturday L Chat.Server.Worker[0] #12
+      [Worker] 运行中 | 在线用户: 0 | 时间: 06/20/2026 16:41:04 +08:00
+warn: 2026-06-20 16:41:04.1668787 +08:00 Saturday L Microsoft.AspNetCore.StaticFiles.StaticFileMiddleware[16] #11
+      The WebRootPath was not found: E:\chat1\.NET_Chat\Chat.Server\bin\Debug\net9.0\wwwroot. Static files may be unavailable.
+info: 2026-06-20 16:41:04.1816540 +08:00 Saturday L Microsoft.Hosting.Lifetime[14] #11
+      Now listening on: http://0.0.0.0:5002
+info: 2026-06-20 16:41:04.1822236 +08:00 Saturday L Microsoft.Hosting.Lifetime[0] #11
+      Application started. Press Ctrl+C to shut down.
+info: 2026-06-20 16:41:04.1823104 +08:00 Saturday L Microsoft.Hosting.Lifetime[0] #11
+      Hosting environment: Production
+info: 2026-06-20 16:41:04.1823489 +08:00 Saturday L Microsoft.Hosting.Lifetime[0] #11
+      Content root path: E:\chat1\.NET_Chat\Chat.Server\bin\Debug\net9.0
+info: 2026-06-20 16:41:14.1493098 +08:00 Saturday L Chat.Server.Worker[0] #9
+      [Worker] 运行中 | 在线用户: 0 | 时间: 06/20/2026 16:41:14 +08:00
+info: 2026-06-20 16:41:24.1520631 +08:00 Saturday L Chat.Server.Worker[0] #11
+      [Worker] 运行中 | 在线用户: 0 | 时间: 06/20/2026 16:41:24 +08:00
+info: 2026-06-20 16:41:34.1622330 +08:00 Saturday L Chat.Server.Worker[0] #11
+      [Worker] 运行中 | 在线用户: 0 | 时间: 06/20/2026 16:41:34 +08:00
+info: 2026-06-20 16:41:44.1645094 +08:00 Saturday L Chat.Server.Worker[0] #11
+      [Worker] 运行中 | 在线用户: 0 | 时间: 06/20/2026 16:41:44 +08:00
+info: 2026-06-20 16:41:54.1783783 +08:00 Saturday L Chat.Server.Worker[0] #11
+      [Worker] 运行中 | 在线用户: 0 | 时间: 06/20/2026 16:41:54 +08:00
+info: 2026-06-20 16:42:04.1822463 +08:00 Saturday L Chat.Server.Worker[0] #11
+      [Worker] 运行中 | 在线用户: 0 | 时间: 06/20/2026 16:42:04 +08:00
+info: 2026-06-20 16:42:14.1867622 +08:00 Saturday L Chat.Server.Worker[0] #11
+      [Worker] 运行中 | 在线用户: 0 | 时间: 06/20/2026 16:42:14 +08:00
+info: 2026-06-20 16:42:24.1919873 +08:00 Saturday L Chat.Server.Worker[0] #11
+      [Worker] 运行中 | 在线用户: 0 | 时间: 06/20/2026 16:42:24 +08:00
+info: 2026-06-20 16:42:34.1984042 +08:00 Saturday L Chat.Server.Worker[0] #11
+      [Worker] 运行中 | 在线用户: 0 | 时间: 06/20/2026 16:42:34 +08:00
+info: 2026-06-20 16:42:44.2025059 +08:00 Saturday L Chat.Server.Worker[0] #11
+      [Worker] 运行中 | 在线用户: 0 | 时间: 06/20/2026 16:42:44 +08:00
+info: 2026-06-20 16:42:54.2168411 +08:00 Saturday L Chat.Server.Worker[0] #11
+      [Worker] 运行中 | 在线用户: 0 | 时间: 06/20/2026 16:42:54 +08:00
+info: 2026-06-20 16:43:04.2208181 +08:00 Saturday L Chat.Server.Worker[0] #14
+      [Worker] 运行中 | 在线用户: 0 | 时间: 06/20/2026 16:43:04 +08:00
+info: 2026-06-20 16:43:14.2249096 +08:00 Saturday L Chat.Server.Worker[0] #14
+      [Worker] 运行中 | 在线用户: 0 | 时间: 06/20/2026 16:43:14 +08:00
+info: 2026-06-20 16:43:24.2376370 +08:00 Saturday L Chat.Server.Worker[0] #14
+      [Worker] 运行中 | 在线用户: 0 | 时间: 06/20/2026 16:43:24 +08:00
+info: 2026-06-20 16:43:34.2384921 +08:00 Saturday L Chat.Server.Worker[0] #14
+      [Worker] 运行中 | 在线用户: 0 | 时间: 06/20/2026 16:43:34 +08:00
+info: 2026-06-20 16:43:44.2513251 +08:00 Saturday L Chat.Server.Worker[0] #14
+      [Worker] 运行中 | 在线用户: 0 | 时间: 06/20/2026 16:43:44 +08:00
+info: 2026-06-20 16:43:54.2589473 +08:00 Saturday L Chat.Server.Worker[0] #14
+      [Worker] 运行中 | 在线用户: 0 | 时间: 06/20/2026 16:43:54 +08:00
+info: 2026-06-20 16:44:04.2698869 +08:00 Saturday L Chat.Server.Worker[0] #14
+      [Worker] 运行中 | 在线用户: 0 | 时间: 06/20/2026 16:44:04 +08:00
+info: 2026-06-20 16:44:14.2859355 +08:00 Saturday L Chat.Server.Worker[0] #14
+      [Worker] 运行中 | 在线用户: 0 | 时间: 06/20/2026 16:44:14 +08:00
+info: 2026-06-20 16:44:24.2976999 +08:00 Saturday L Chat.Server.Worker[0] #11
+      [Worker] 运行中 | 在线用户: 0 | 时间: 06/20/2026 16:44:24 +08:00
+info: 2026-06-20 16:44:34.3106078 +08:00 Saturday L Chat.Server.Worker[0] #11
+      [Worker] 运行中 | 在线用户: 0 | 时间: 06/20/2026 16:44:34 +08:00
+info: 2026-06-20 16:44:44.3262057 +08:00 Saturday L Chat.Server.Worker[0] #11
+      [Worker] 运行中 | 在线用户: 0 | 时间: 06/20/2026 16:44:44 +08:00
+info: 2026-06-20 16:44:54.3354632 +08:00 Saturday L Chat.Server.Worker[0] #11
+      [Worker] 运行中 | 在线用户: 0 | 时间: 06/20/2026 16:44:54 +08:00
+info: 2026-06-20 16:45:04.3371872 +08:00 Saturday L Chat.Server.Worker[0] #11
+      [Worker] 运行中 | 在线用户: 0 | 时间: 06/20/2026 16:45:04 +08:00
+info: 2026-06-20 16:45:14.3496393 +08:00 Saturday L Chat.Server.Worker[0] #11
+      [Worker] 运行中 | 在线用户: 0 | 时间: 06/20/2026 16:45:14 +08:00
+info: 2026-06-20 16:45:24.3578342 +08:00 Saturday L Chat.Server.Worker[0] #14
+      [Worker] 运行中 | 在线用户: 0 | 时间: 06/20/2026 16:45:24 +08:00
+info: 2026-06-20 16:45:34.3651966 +08:00 Saturday L Chat.Server.Worker[0] #14
+      [Worker] 运行中 | 在线用户: 0 | 时间: 06/20/2026 16:45:34 +08:00
+info: 2026-06-20 16:45:38.2137923 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[1] #13
+      Request starting HTTP/1.1 POST http://127.0.0.1:5002/api/auth/login - application/json;+charset=utf-8 -
+info: 2026-06-20 16:45:38.2863494 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[0] #13
+      Executing endpoint 'Chat.Server.Controllers.AuthController.Login (Chat.Server)'
+info: 2026-06-20 16:45:38.3030793 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102] #13
+      Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Chat.Application.Dtos.LoginResponse]] Login(Chat.Application.Dtos.LoginRequest) on controller Chat.Server.Controllers.AuthController (Chat.Server).
+info: 2026-06-20 16:45:38.5401976 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.SystemTextJsonResultExecutor[1] #13
+      Executing JsonResult, writing value of type 'Furion.UnifyResult.RESTfulResult`1[[System.Object, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+info: 2026-06-20 16:45:38.5740454 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105] #13
+      Executed action Chat.Server.Controllers.AuthController.Login (Chat.Server) in 264.5206ms
+info: 2026-06-20 16:45:38.5752732 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[1] #13
+      Executed endpoint 'Chat.Server.Controllers.AuthController.Login (Chat.Server)'
+info: 2026-06-20 16:45:38.5784795 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[2] #13
+      Request finished HTTP/1.1 POST http://127.0.0.1:5002/api/auth/login - 200 - application/json;+charset=utf-8 365.4000ms
+info: 2026-06-20 16:45:41.0057260 +08:00 Saturday L Chat.Server.ChatWebSocketPlugin[0] #11
+      [WS] 收到文本消息: {"type":"auth","token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy9...
+info: 2026-06-20 16:45:41.0100470 +08:00 Saturday L Chat.Server.ChatWebSocketPlugin[0] #11
+      [WS] 消息类型: auth
+info: 2026-06-20 16:45:41.0195112 +08:00 Saturday L Chat.Server.ChatWebSocketPlugin[0] #11
+      [WS] 收到认证请求 Token长度=505, 前20字符=eyJhbGciOiJIUzI1NiIs
+info: 2026-06-20 16:45:41.0663562 +08:00 Saturday L Chat.Server.ChatWebSocketPlugin[0] #13
+      [WS] 用户 admin(Id=1) 认证成功
+info: 2026-06-20 16:45:44.3794252 +08:00 Saturday L Chat.Server.Worker[0] #13
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:45:44 +08:00
+info: 2026-06-20 16:45:54.3918923 +08:00 Saturday L Chat.Server.Worker[0] #12
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:45:54 +08:00
+info: 2026-06-20 16:46:04.4010250 +08:00 Saturday L Chat.Server.Worker[0] #13
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:46:04 +08:00
+info: 2026-06-20 16:46:14.4153332 +08:00 Saturday L Chat.Server.Worker[0] #13
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:46:14 +08:00
+info: 2026-06-20 16:46:24.4201451 +08:00 Saturday L Chat.Server.Worker[0] #13
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:46:24 +08:00
+info: 2026-06-20 16:46:34.4259860 +08:00 Saturday L Chat.Server.Worker[0] #13
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:46:34 +08:00
+info: 2026-06-20 16:46:44.4403685 +08:00 Saturday L Chat.Server.Worker[0] #13
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:46:44 +08:00
+info: 2026-06-20 16:46:54.4470143 +08:00 Saturday L Chat.Server.Worker[0] #13
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:46:54 +08:00
+info: 2026-06-20 16:47:04.4551657 +08:00 Saturday L Chat.Server.Worker[0] #15
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:47:04 +08:00
+info: 2026-06-20 16:47:14.4565257 +08:00 Saturday L Chat.Server.Worker[0] #15
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:47:14 +08:00
+info: 2026-06-20 16:47:24.4589773 +08:00 Saturday L Chat.Server.Worker[0] #13
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:47:24 +08:00
+info: 2026-06-20 16:47:34.4707941 +08:00 Saturday L Chat.Server.Worker[0] #15
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:47:34 +08:00
+info: 2026-06-20 16:47:44.4728324 +08:00 Saturday L Chat.Server.Worker[0] #13
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:47:44 +08:00
+info: 2026-06-20 16:47:54.4788818 +08:00 Saturday L Chat.Server.Worker[0] #13
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:47:54 +08:00
+info: 2026-06-20 16:48:04.4917868 +08:00 Saturday L Chat.Server.Worker[0] #13
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:48:04 +08:00
+info: 2026-06-20 16:48:14.5004970 +08:00 Saturday L Chat.Server.Worker[0] #13
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:48:14 +08:00
+info: 2026-06-20 16:48:24.5047274 +08:00 Saturday L Chat.Server.Worker[0] #13
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:48:24 +08:00
+info: 2026-06-20 16:48:34.5186209 +08:00 Saturday L Chat.Server.Worker[0] #13
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:48:34 +08:00
+info: 2026-06-20 16:48:44.5283502 +08:00 Saturday L Chat.Server.Worker[0] #17
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:48:44 +08:00
+info: 2026-06-20 16:48:54.5334049 +08:00 Saturday L Chat.Server.Worker[0] #17
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:48:54 +08:00
+info: 2026-06-20 16:49:00.9458891 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[1] #19
+      Request starting HTTP/1.1 POST http://127.0.0.1:5002/api/auth/login - application/json;+charset=utf-8 -
+info: 2026-06-20 16:49:00.9490382 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[0] #19
+      Executing endpoint 'Chat.Server.Controllers.AuthController.Login (Chat.Server)'
+info: 2026-06-20 16:49:00.9493124 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102] #19
+      Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Chat.Application.Dtos.LoginResponse]] Login(Chat.Application.Dtos.LoginRequest) on controller Chat.Server.Controllers.AuthController (Chat.Server).
+info: 2026-06-20 16:49:01.0435139 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.SystemTextJsonResultExecutor[1] #19
+      Executing JsonResult, writing value of type 'Furion.UnifyResult.RESTfulResult`1[[System.Object, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+info: 2026-06-20 16:49:01.0439497 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105] #19
+      Executed action Chat.Server.Controllers.AuthController.Login (Chat.Server) in 94.5835ms
+info: 2026-06-20 16:49:01.0439881 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[1] #19
+      Executed endpoint 'Chat.Server.Controllers.AuthController.Login (Chat.Server)'
+info: 2026-06-20 16:49:01.0446702 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[2] #19
+      Request finished HTTP/1.1 POST http://127.0.0.1:5002/api/auth/login - 200 - application/json;+charset=utf-8 98.7829ms
+info: 2026-06-20 16:49:03.4283788 +08:00 Saturday L Chat.Server.ChatWebSocketPlugin[0] #19
+      [WS] 收到文本消息: {"type":"auth","token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy9...
+info: 2026-06-20 16:49:03.4284329 +08:00 Saturday L Chat.Server.ChatWebSocketPlugin[0] #19
+      [WS] 消息类型: auth
+info: 2026-06-20 16:49:03.4284774 +08:00 Saturday L Chat.Server.ChatWebSocketPlugin[0] #19
+      [WS] 收到认证请求 Token长度=505, 前20字符=eyJhbGciOiJIUzI1NiIs
+info: 2026-06-20 16:49:03.4345150 +08:00 Saturday L Chat.Server.ChatWebSocketPlugin[0] #19
+      [WS] 用户 admin(Id=1) 认证成功
+info: 2026-06-20 16:49:04.5451218 +08:00 Saturday L Chat.Server.Worker[0] #17
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:49:04 +08:00
+info: 2026-06-20 16:49:09.7228798 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[1] #20
+      Request starting HTTP/1.1 GET http://localhost:5002/api/account/profile - - -
+info: 2026-06-20 16:49:09.7454831 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[0] #20
+      Executing endpoint 'Chat.Server.Controllers.AccountController.GetProfile (Chat.Server)'
+info: 2026-06-20 16:49:09.7477278 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102] #20
+      Route matched with {action = "GetProfile", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Chat.Application.Dtos.UserProfileDto]] GetProfile() on controller Chat.Server.Controllers.AccountController (Chat.Server).
+info: 2026-06-20 16:49:09.8085848 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.SystemTextJsonResultExecutor[1] #20
+      Executing JsonResult, writing value of type 'Furion.UnifyResult.RESTfulResult`1[[System.Object, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+info: 2026-06-20 16:49:09.8088106 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105] #20
+      Executed action Chat.Server.Controllers.AccountController.GetProfile (Chat.Server) in 61.0338ms
+info: 2026-06-20 16:49:09.8088323 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[1] #20
+      Executed endpoint 'Chat.Server.Controllers.AccountController.GetProfile (Chat.Server)'
+info: 2026-06-20 16:49:09.8089487 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[2] #20
+      Request finished HTTP/1.1 GET http://localhost:5002/api/account/profile - 200 - application/json;+charset=utf-8 86.0642ms
+info: 2026-06-20 16:49:14.5586473 +08:00 Saturday L Chat.Server.Worker[0] #17
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:49:14 +08:00
+info: 2026-06-20 16:49:24.5684797 +08:00 Saturday L Chat.Server.Worker[0] #17
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:49:24 +08:00
+info: 2026-06-20 16:49:34.5688214 +08:00 Saturday L Chat.Server.Worker[0] #17
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:49:34 +08:00
+info: 2026-06-20 16:49:44.5697917 +08:00 Saturday L Chat.Server.Worker[0] #17
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:49:44 +08:00
+info: 2026-06-20 16:49:54.5766568 +08:00 Saturday L Chat.Server.Worker[0] #17
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:49:54 +08:00
+info: 2026-06-20 16:50:04.5804991 +08:00 Saturday L Chat.Server.Worker[0] #17
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:50:04 +08:00
+info: 2026-06-20 16:50:14.5938095 +08:00 Saturday L Chat.Server.Worker[0] #17
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:50:14 +08:00
+info: 2026-06-20 16:50:24.6082307 +08:00 Saturday L Chat.Server.Worker[0] #23
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:50:24 +08:00
+info: 2026-06-20 16:50:34.6137994 +08:00 Saturday L Chat.Server.Worker[0] #23
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:50:34 +08:00
+info: 2026-06-20 16:50:44.6151154 +08:00 Saturday L Chat.Server.Worker[0] #24
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:50:44 +08:00
+info: 2026-06-20 16:50:54.6208353 +08:00 Saturday L Chat.Server.Worker[0] #24
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:50:54 +08:00
+info: 2026-06-20 16:51:02.0394340 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[1] #23
+      Request starting HTTP/1.1 POST http://localhost:5002/api/auth/login - application/json 60
+info: 2026-06-20 16:51:02.0397384 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[0] #23
+      Executing endpoint 'Chat.Server.Controllers.AuthController.Login (Chat.Server)'
+info: 2026-06-20 16:51:02.0398612 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102] #23
+      Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Chat.Application.Dtos.LoginResponse]] Login(Chat.Application.Dtos.LoginRequest) on controller Chat.Server.Controllers.AuthController (Chat.Server).
+info: 2026-06-20 16:51:02.1728383 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1] #23
+      Executing BadRequestObjectResult, writing value of type 'Chat.Application.Dtos.LoginResponse'.
+info: 2026-06-20 16:51:02.1753980 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105] #23
+      Executed action Chat.Server.Controllers.AuthController.Login (Chat.Server) in 135.5038ms
+info: 2026-06-20 16:51:02.1754335 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[1] #23
+      Executed endpoint 'Chat.Server.Controllers.AuthController.Login (Chat.Server)'
+info: 2026-06-20 16:51:02.1755499 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[2] #23
+      Request finished HTTP/1.1 POST http://localhost:5002/api/auth/login - 400 - application/json;+charset=utf-8 136.1318ms
+info: 2026-06-20 16:51:02.2869776 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[1] #24
+      Request starting HTTP/1.1 GET http://localhost:5002/api/channels - - -
+info: 2026-06-20 16:51:02.2882698 +08:00 Saturday L Microsoft.AspNetCore.Authorization.DefaultAuthorizationService[2] #24
+      Authorization failed. These requirements were not met:
+      DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+info: 2026-06-20 16:51:02.2906063 +08:00 Saturday L Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler[12] #24
+      AuthenticationScheme: Bearer was challenged.
+info: 2026-06-20 16:51:02.2961287 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[2] #24
+      Request finished HTTP/1.1 GET http://localhost:5002/api/channels - 200 - application/json;+charset=utf-8 9.1500ms
+info: 2026-06-20 16:51:04.6265363 +08:00 Saturday L Chat.Server.Worker[0] #24
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:51:04 +08:00
+info: 2026-06-20 16:51:14.6325719 +08:00 Saturday L Chat.Server.Worker[0] #24
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:51:14 +08:00
+info: 2026-06-20 16:51:24.6476056 +08:00 Saturday L Chat.Server.Worker[0] #26
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:51:24 +08:00
+info: 2026-06-20 16:51:34.6604509 +08:00 Saturday L Chat.Server.Worker[0] #26
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:51:34 +08:00
+info: 2026-06-20 16:51:36.6132209 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[1] #24
+      Request starting HTTP/1.1 POST http://localhost:5002/api/auth/login - application/json 58
+info: 2026-06-20 16:51:36.6137554 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[0] #24
+      Executing endpoint 'Chat.Server.Controllers.AuthController.Login (Chat.Server)'
+info: 2026-06-20 16:51:36.6139063 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102] #24
+      Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Chat.Application.Dtos.LoginResponse]] Login(Chat.Application.Dtos.LoginRequest) on controller Chat.Server.Controllers.AuthController (Chat.Server).
+info: 2026-06-20 16:51:36.7508699 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.SystemTextJsonResultExecutor[1] #27
+      Executing JsonResult, writing value of type 'Furion.UnifyResult.RESTfulResult`1[[System.Object, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+info: 2026-06-20 16:51:36.7511501 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105] #27
+      Executed action Chat.Server.Controllers.AuthController.Login (Chat.Server) in 137.1664ms
+info: 2026-06-20 16:51:36.7511852 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[1] #27
+      Executed endpoint 'Chat.Server.Controllers.AuthController.Login (Chat.Server)'
+info: 2026-06-20 16:51:36.7513155 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[2] #27
+      Request finished HTTP/1.1 POST http://localhost:5002/api/auth/login - 200 - application/json;+charset=utf-8 138.0890ms
+info: 2026-06-20 16:51:36.7756666 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[1] #27
+      Request starting HTTP/1.1 GET http://localhost:5002/api/channels - - -
+info: 2026-06-20 16:51:36.7772585 +08:00 Saturday L Microsoft.AspNetCore.Authorization.DefaultAuthorizationService[2] #27
+      Authorization failed. These requirements were not met:
+      DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+info: 2026-06-20 16:51:36.7774193 +08:00 Saturday L Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerHandler[12] #27
+      AuthenticationScheme: Bearer was challenged.
+info: 2026-06-20 16:51:36.7777516 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[2] #27
+      Request finished HTTP/1.1 GET http://localhost:5002/api/channels - 200 - application/json;+charset=utf-8 2.0827ms
+info: 2026-06-20 16:51:44.6679618 +08:00 Saturday L Chat.Server.Worker[0] #24
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:51:44 +08:00
+info: 2026-06-20 16:51:45.4158730 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[1] #24
+      Request starting HTTP/1.1 POST http://localhost:5002/api/auth/login - application/json 58
+info: 2026-06-20 16:51:45.4160660 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[0] #24
+      Executing endpoint 'Chat.Server.Controllers.AuthController.Login (Chat.Server)'
+info: 2026-06-20 16:51:45.4161388 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102] #24
+      Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Chat.Application.Dtos.LoginResponse]] Login(Chat.Application.Dtos.LoginRequest) on controller Chat.Server.Controllers.AuthController (Chat.Server).
+info: 2026-06-20 16:51:45.5559580 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.SystemTextJsonResultExecutor[1] #28
+      Executing JsonResult, writing value of type 'Furion.UnifyResult.RESTfulResult`1[[System.Object, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+info: 2026-06-20 16:51:45.5562124 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105] #28
+      Executed action Chat.Server.Controllers.AuthController.Login (Chat.Server) in 140.0501ms
+info: 2026-06-20 16:51:45.5562308 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[1] #28
+      Executed endpoint 'Chat.Server.Controllers.AuthController.Login (Chat.Server)'
+info: 2026-06-20 16:51:45.5563025 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[2] #28
+      Request finished HTTP/1.1 POST http://localhost:5002/api/auth/login - 200 - application/json;+charset=utf-8 140.4194ms
+info: 2026-06-20 16:51:54.6240278 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[1] #27
+      Request starting HTTP/1.1 POST http://localhost:5002/api/auth/login - application/json 58
+info: 2026-06-20 16:51:54.6245472 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[0] #27
+      Executing endpoint 'Chat.Server.Controllers.AuthController.Login (Chat.Server)'
+info: 2026-06-20 16:51:54.6246960 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102] #27
+      Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Chat.Application.Dtos.LoginResponse]] Login(Chat.Application.Dtos.LoginRequest) on controller Chat.Server.Controllers.AuthController (Chat.Server).
+info: 2026-06-20 16:51:54.6679944 +08:00 Saturday L Chat.Server.Worker[0] #24
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:51:54 +08:00
+info: 2026-06-20 16:51:54.7416476 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.SystemTextJsonResultExecutor[1] #24
+      Executing JsonResult, writing value of type 'Furion.UnifyResult.RESTfulResult`1[[System.Object, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+info: 2026-06-20 16:51:54.7418596 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105] #24
+      Executed action Chat.Server.Controllers.AuthController.Login (Chat.Server) in 117.1275ms
+info: 2026-06-20 16:51:54.7418789 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[1] #24
+      Executed endpoint 'Chat.Server.Controllers.AuthController.Login (Chat.Server)'
+info: 2026-06-20 16:51:54.7419464 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[2] #24
+      Request finished HTTP/1.1 POST http://localhost:5002/api/auth/login - 200 - application/json;+charset=utf-8 118.0071ms
+info: 2026-06-20 16:51:54.7579522 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[1] #28
+      Request starting HTTP/1.1 GET http://localhost:5002/api/channels - - -
+info: 2026-06-20 16:51:54.7584911 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[0] #28
+      Executing endpoint 'Chat.Server.Controllers.ChannelController.GetChannels (Chat.Server)'
+info: 2026-06-20 16:51:54.7607235 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102] #28
+      Route matched with {action = "GetChannels", controller = "Channel"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[Chat.Application.Dtos.ChannelDto]]] GetChannels() on controller Chat.Server.Controllers.ChannelController (Chat.Server).
+info: 2026-06-20 16:51:54.8720078 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.SystemTextJsonResultExecutor[1] #28
+      Executing JsonResult, writing value of type 'Furion.UnifyResult.RESTfulResult`1[[System.Object, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+info: 2026-06-20 16:51:54.8746454 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105] #28
+      Executed action Chat.Server.Controllers.ChannelController.GetChannels (Chat.Server) in 113.8798ms
+info: 2026-06-20 16:51:54.8746770 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[1] #28
+      Executed endpoint 'Chat.Server.Controllers.ChannelController.GetChannels (Chat.Server)'
+info: 2026-06-20 16:51:54.8747413 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[2] #28
+      Request finished HTTP/1.1 GET http://localhost:5002/api/channels - 200 - application/json;+charset=utf-8 116.7816ms
+info: 2026-06-20 16:52:04.6763624 +08:00 Saturday L Chat.Server.Worker[0] #28
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:52:04 +08:00
+info: 2026-06-20 16:52:14.6907299 +08:00 Saturday L Chat.Server.Worker[0] #28
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:52:14 +08:00
+info: 2026-06-20 16:52:15.2508282 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[1] #24
+      Request starting HTTP/1.1 POST http://localhost:5002/api/auth/login - application/json 58
+info: 2026-06-20 16:52:15.2509874 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[0] #24
+      Executing endpoint 'Chat.Server.Controllers.AuthController.Login (Chat.Server)'
+info: 2026-06-20 16:52:15.2510667 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102] #24
+      Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Chat.Application.Dtos.LoginResponse]] Login(Chat.Application.Dtos.LoginRequest) on controller Chat.Server.Controllers.AuthController (Chat.Server).
+info: 2026-06-20 16:52:15.3519806 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.SystemTextJsonResultExecutor[1] #28
+      Executing JsonResult, writing value of type 'Furion.UnifyResult.RESTfulResult`1[[System.Object, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+info: 2026-06-20 16:52:15.3521285 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105] #28
+      Executed action Chat.Server.Controllers.AuthController.Login (Chat.Server) in 101.0409ms
+info: 2026-06-20 16:52:15.3521501 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[1] #28
+      Executed endpoint 'Chat.Server.Controllers.AuthController.Login (Chat.Server)'
+info: 2026-06-20 16:52:15.3522178 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[2] #28
+      Request finished HTTP/1.1 POST http://localhost:5002/api/auth/login - 200 - application/json;+charset=utf-8 101.3851ms
+info: 2026-06-20 16:52:15.3679670 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[1] #24
+      Request starting HTTP/1.1 GET http://localhost:5002/api/channels - - -
+info: 2026-06-20 16:52:15.3683654 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[0] #24
+      Executing endpoint 'Chat.Server.Controllers.ChannelController.GetChannels (Chat.Server)'
+info: 2026-06-20 16:52:15.3684569 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102] #24
+      Route matched with {action = "GetChannels", controller = "Channel"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[Chat.Application.Dtos.ChannelDto]]] GetChannels() on controller Chat.Server.Controllers.ChannelController (Chat.Server).
+info: 2026-06-20 16:52:15.4324303 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.SystemTextJsonResultExecutor[1] #29
+      Executing JsonResult, writing value of type 'Furion.UnifyResult.RESTfulResult`1[[System.Object, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+info: 2026-06-20 16:52:15.4325647 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105] #29
+      Executed action Chat.Server.Controllers.ChannelController.GetChannels (Chat.Server) in 64.0794ms
+info: 2026-06-20 16:52:15.4325858 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[1] #29
+      Executed endpoint 'Chat.Server.Controllers.ChannelController.GetChannels (Chat.Server)'
+info: 2026-06-20 16:52:15.4326527 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[2] #29
+      Request finished HTTP/1.1 GET http://localhost:5002/api/channels - 200 - application/json;+charset=utf-8 64.6750ms
+info: 2026-06-20 16:52:24.7069745 +08:00 Saturday L Chat.Server.Worker[0] #28
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:52:24 +08:00
+info: 2026-06-20 16:52:34.7141615 +08:00 Saturday L Chat.Server.Worker[0] #28
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:52:34 +08:00
+info: 2026-06-20 16:52:44.7292884 +08:00 Saturday L Chat.Server.Worker[0] #28
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:52:44 +08:00
+info: 2026-06-20 16:52:46.1657614 +08:00 Saturday L Chat.Server.ChatWebSocketPlugin[0] #29
+      [WS] 收到文本消息: {"type":"chat","content":"111","toUserId":null,"channelId":null}
+info: 2026-06-20 16:52:46.1658254 +08:00 Saturday L Chat.Server.ChatWebSocketPlugin[0] #29
+      [WS] 消息类型: chat
+fail: 2026-06-20 16:52:46.1875413 +08:00 Saturday L Chat.Server.ChatWebSocketPlugin[0] #28
+      [WS] 聊天消息处理异常      
+      ++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+      MySqlConnector.MySqlException (0x80004005): Unknown column 'room_id' in 'field list'
+         at SqlSugar.MySqlProvider.GetScalarAsync(String sql, SugarParameter[] parameters)
+         at SqlSugar.MySqlProvider.GetScalarAsync(String sql, SugarParameter[] parameters)
+         at SqlSugar.InsertableProvider`1.ExecuteReturnBigIdentityAsync()
+         at Chat.Server.ChatWebSocketPlugin.HandleChatMessage(IWebSocket webSocket, String rawText) in E:\chat1\.NET_Chat\Chat.Server\ChatWebSocketPlugin.cs:line 331
+      ++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+info: 2026-06-20 16:52:54.7351525 +08:00 Saturday L Chat.Server.Worker[0] #29
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:52:54 +08:00
+info: 2026-06-20 16:53:04.7496969 +08:00 Saturday L Chat.Server.Worker[0] #29
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:53:04 +08:00
+info: 2026-06-20 16:53:11.3187035 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[1] #29
+      Request starting HTTP/1.1 POST http://127.0.0.1:5002/api/auth/login - application/json;+charset=utf-8 -
+info: 2026-06-20 16:53:11.3189038 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[0] #29
+      Executing endpoint 'Chat.Server.Controllers.AuthController.Login (Chat.Server)'
+info: 2026-06-20 16:53:11.3189708 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102] #29
+      Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Chat.Application.Dtos.LoginResponse]] Login(Chat.Application.Dtos.LoginRequest) on controller Chat.Server.Controllers.AuthController (Chat.Server).
+info: 2026-06-20 16:53:11.4445917 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.SystemTextJsonResultExecutor[1] #29
+      Executing JsonResult, writing value of type 'Furion.UnifyResult.RESTfulResult`1[[System.Object, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+info: 2026-06-20 16:53:11.4447399 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105] #29
+      Executed action Chat.Server.Controllers.AuthController.Login (Chat.Server) in 125.7427ms
+info: 2026-06-20 16:53:11.4447551 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[1] #29
+      Executed endpoint 'Chat.Server.Controllers.AuthController.Login (Chat.Server)'
+info: 2026-06-20 16:53:11.4448249 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[2] #29
+      Request finished HTTP/1.1 POST http://127.0.0.1:5002/api/auth/login - 200 - application/json;+charset=utf-8 126.1193ms
+info: 2026-06-20 16:53:13.8341942 +08:00 Saturday L Chat.Server.ChatWebSocketPlugin[0] #31
+      [WS] 收到文本消息: {"type":"auth","token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy9...
+info: 2026-06-20 16:53:13.8342347 +08:00 Saturday L Chat.Server.ChatWebSocketPlugin[0] #31
+      [WS] 消息类型: auth
+info: 2026-06-20 16:53:13.8342657 +08:00 Saturday L Chat.Server.ChatWebSocketPlugin[0] #31
+      [WS] 收到认证请求 Token长度=505, 前20字符=eyJhbGciOiJIUzI1NiIs
+info: 2026-06-20 16:53:13.8379675 +08:00 Saturday L Chat.Server.ChatWebSocketPlugin[0] #31
+      [WS] 用户 admin(Id=1) 认证成功
+info: 2026-06-20 16:53:14.7645259 +08:00 Saturday L Chat.Server.Worker[0] #28
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:53:14 +08:00
+info: 2026-06-20 16:53:21.4124028 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[1] #28
+      Request starting HTTP/1.1 GET http://localhost:5002/api/account/profile - - -
+info: 2026-06-20 16:53:21.4144046 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[0] #28
+      Executing endpoint 'Chat.Server.Controllers.AccountController.GetProfile (Chat.Server)'
+info: 2026-06-20 16:53:21.4145886 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102] #28
+      Route matched with {action = "GetProfile", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Chat.Application.Dtos.UserProfileDto]] GetProfile() on controller Chat.Server.Controllers.AccountController (Chat.Server).
+info: 2026-06-20 16:53:21.4746488 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.SystemTextJsonResultExecutor[1] #31
+      Executing JsonResult, writing value of type 'Furion.UnifyResult.RESTfulResult`1[[System.Object, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+info: 2026-06-20 16:53:21.4747860 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105] #31
+      Executed action Chat.Server.Controllers.AccountController.GetProfile (Chat.Server) in 60.1599ms
+info: 2026-06-20 16:53:21.4748021 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[1] #31
+      Executed endpoint 'Chat.Server.Controllers.AccountController.GetProfile (Chat.Server)'
+info: 2026-06-20 16:53:21.4880618 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[2] #31
+      Request finished HTTP/1.1 GET http://localhost:5002/api/account/profile - 200 - application/json;+charset=utf-8 75.6567ms
+info: 2026-06-20 16:53:24.7774806 +08:00 Saturday L Chat.Server.Worker[0] #31
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:53:24 +08:00
+info: 2026-06-20 16:53:34.7875986 +08:00 Saturday L Chat.Server.Worker[0] #31
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:53:34 +08:00
+info: 2026-06-20 16:53:44.7935220 +08:00 Saturday L Chat.Server.Worker[0] #31
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:53:44 +08:00
+info: 2026-06-20 16:53:49.7175665 +08:00 Saturday L Chat.Server.ChatWebSocketPlugin[0] #30
+      [WS] 收到文本消息: {"type":"chat","content":"111","toUserId":null,"channelId":null}
+info: 2026-06-20 16:53:49.7176289 +08:00 Saturday L Chat.Server.ChatWebSocketPlugin[0] #30
+      [WS] 消息类型: chat
+fail: 2026-06-20 16:53:49.7220870 +08:00 Saturday L Chat.Server.ChatWebSocketPlugin[0] #30
+      [WS] 聊天消息处理异常      
+      ++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+      MySqlConnector.MySqlException (0x80004005): Unknown column 'room_id' in 'field list'
+         at SqlSugar.MySqlProvider.GetScalarAsync(String sql, SugarParameter[] parameters)
+         at SqlSugar.MySqlProvider.GetScalarAsync(String sql, SugarParameter[] parameters)
+         at SqlSugar.InsertableProvider`1.ExecuteReturnBigIdentityAsync()
+         at Chat.Server.ChatWebSocketPlugin.HandleChatMessage(IWebSocket webSocket, String rawText) in E:\chat1\.NET_Chat\Chat.Server\ChatWebSocketPlugin.cs:line 331
+      ++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+info: 2026-06-20 16:53:54.7960393 +08:00 Saturday L Chat.Server.Worker[0] #30
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:53:54 +08:00
+info: 2026-06-20 16:54:04.7989040 +08:00 Saturday L Chat.Server.Worker[0] #30
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:54:04 +08:00
+info: 2026-06-20 16:54:14.8003713 +08:00 Saturday L Chat.Server.Worker[0] #31
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:54:14 +08:00
+info: 2026-06-20 16:54:24.8085889 +08:00 Saturday L Chat.Server.Worker[0] #31
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:54:24 +08:00
+info: 2026-06-20 16:54:34.8179376 +08:00 Saturday L Chat.Server.Worker[0] #3
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:54:34 +08:00
+info: 2026-06-20 16:54:44.8238355 +08:00 Saturday L Chat.Server.Worker[0] #31
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:54:44 +08:00
+info: 2026-06-20 16:54:54.8260571 +08:00 Saturday L Chat.Server.Worker[0] #30
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:54:54 +08:00
+info: 2026-06-20 16:55:04.3780974 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[1] #30
+      Request starting HTTP/1.1 GET http://localhost:5002/api/posts?pageIndex=1&pageSize=10&sortBy=time - - -
+info: 2026-06-20 16:55:04.3788329 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[0] #30
+      Executing endpoint 'Chat.Server.Controllers.PostController.GetPosts (Chat.Server)'
+info: 2026-06-20 16:55:04.3875361 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102] #30
+      Route matched with {action = "GetPosts", controller = "Post"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Chat.Application.Dtos.PaginatedResponse`1[Chat.Application.Dtos.PostDto]]] GetPosts(Chat.Application.Dtos.PostQueryRequest) on controller Chat.Server.Controllers.PostController (Chat.Server).
+info: 2026-06-20 16:55:04.5485171 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.SystemTextJsonResultExecutor[1] #26
+      Executing JsonResult, writing value of type 'Furion.UnifyResult.RESTfulResult`1[[System.Object, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+info: 2026-06-20 16:55:04.5501667 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105] #26
+      Executed action Chat.Server.Controllers.PostController.GetPosts (Chat.Server) in 162.5662ms
+info: 2026-06-20 16:55:04.5501936 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[1] #26
+      Executed endpoint 'Chat.Server.Controllers.PostController.GetPosts (Chat.Server)'
+info: 2026-06-20 16:55:04.5502644 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[2] #26
+      Request finished HTTP/1.1 GET http://localhost:5002/api/posts?pageIndex=1&pageSize=10&sortBy=time - 200 - application/json;+charset=utf-8 172.1712ms
+info: 2026-06-20 16:55:04.8265108 +08:00 Saturday L Chat.Server.Worker[0] #26
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:55:04 +08:00
+info: 2026-06-20 16:55:14.8305375 +08:00 Saturday L Chat.Server.Worker[0] #31
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:55:14 +08:00
+info: 2026-06-20 16:55:24.8357913 +08:00 Saturday L Chat.Server.Worker[0] #31
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:55:24 +08:00
+info: 2026-06-20 16:55:34.8455450 +08:00 Saturday L Chat.Server.Worker[0] #31
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:55:34 +08:00
+info: 2026-06-20 16:55:37.1385211 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[1] #31
+      Request starting HTTP/1.1 POST http://localhost:5002/api/auth/login - application/json 58
+info: 2026-06-20 16:55:37.1388321 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[0] #31
+      Executing endpoint 'Chat.Server.Controllers.AuthController.Login (Chat.Server)'
+info: 2026-06-20 16:55:37.1389745 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102] #31
+      Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Chat.Application.Dtos.LoginResponse]] Login(Chat.Application.Dtos.LoginRequest) on controller Chat.Server.Controllers.AuthController (Chat.Server).
+info: 2026-06-20 16:55:37.2812982 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.SystemTextJsonResultExecutor[1] #31
+      Executing JsonResult, writing value of type 'Furion.UnifyResult.RESTfulResult`1[[System.Object, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+info: 2026-06-20 16:55:37.2814681 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105] #31
+      Executed action Chat.Server.Controllers.AuthController.Login (Chat.Server) in 142.4616ms
+info: 2026-06-20 16:55:37.2814826 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[1] #31
+      Executed endpoint 'Chat.Server.Controllers.AuthController.Login (Chat.Server)'
+info: 2026-06-20 16:55:37.2815551 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[2] #31
+      Request finished HTTP/1.1 POST http://localhost:5002/api/auth/login - 200 - application/json;+charset=utf-8 143.0410ms
+info: 2026-06-20 16:55:37.2999401 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[1] #27
+      Request starting HTTP/1.1 GET http://localhost:5002/api/channels - - -
+info: 2026-06-20 16:55:37.3003621 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[0] #27
+      Executing endpoint 'Chat.Server.Controllers.ChannelController.GetChannels (Chat.Server)'
+info: 2026-06-20 16:55:37.3004665 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102] #27
+      Route matched with {action = "GetChannels", controller = "Channel"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[Chat.Application.Dtos.ChannelDto]]] GetChannels() on controller Chat.Server.Controllers.ChannelController (Chat.Server).
+info: 2026-06-20 16:55:37.4181140 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.SystemTextJsonResultExecutor[1] #30
+      Executing JsonResult, writing value of type 'Furion.UnifyResult.RESTfulResult`1[[System.Object, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+info: 2026-06-20 16:55:37.4182487 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105] #30
+      Executed action Chat.Server.Controllers.ChannelController.GetChannels (Chat.Server) in 117.7556ms
+info: 2026-06-20 16:55:37.4182663 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[1] #30
+      Executed endpoint 'Chat.Server.Controllers.ChannelController.GetChannels (Chat.Server)'
+info: 2026-06-20 16:55:37.4183389 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[2] #30
+      Request finished HTTP/1.1 GET http://localhost:5002/api/channels - 200 - application/json;+charset=utf-8 118.3963ms
+info: 2026-06-20 16:55:44.8476832 +08:00 Saturday L Chat.Server.Worker[0] #31
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:55:44 +08:00
+info: 2026-06-20 16:55:54.8489659 +08:00 Saturday L Chat.Server.Worker[0] #27
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:55:54 +08:00
+info: 2026-06-20 16:56:04.8491447 +08:00 Saturday L Chat.Server.Worker[0] #27
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:56:04 +08:00
+info: 2026-06-20 16:56:14.8600739 +08:00 Saturday L Chat.Server.Worker[0] #31
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:56:14 +08:00
+info: 2026-06-20 16:56:24.8660637 +08:00 Saturday L Chat.Server.Worker[0] #27
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:56:24 +08:00
+info: 2026-06-20 16:56:34.8773022 +08:00 Saturday L Chat.Server.Worker[0] #27
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:56:34 +08:00
+info: 2026-06-20 16:56:44.8842046 +08:00 Saturday L Chat.Server.Worker[0] #23
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:56:44 +08:00
+info: 2026-06-20 16:56:54.8883509 +08:00 Saturday L Chat.Server.Worker[0] #23
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:56:54 +08:00
+info: 2026-06-20 16:57:04.8978057 +08:00 Saturday L Chat.Server.Worker[0] #23
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:57:04 +08:00
+info: 2026-06-20 16:57:14.9081623 +08:00 Saturday L Chat.Server.Worker[0] #23
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:57:14 +08:00
+info: 2026-06-20 16:57:24.9178034 +08:00 Saturday L Chat.Server.Worker[0] #27
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:57:24 +08:00
+info: 2026-06-20 16:57:34.9313156 +08:00 Saturday L Chat.Server.Worker[0] #27
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:57:34 +08:00
+info: 2026-06-20 16:57:44.9347630 +08:00 Saturday L Chat.Server.Worker[0] #23
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:57:44 +08:00
+info: 2026-06-20 16:57:54.9458009 +08:00 Saturday L Chat.Server.Worker[0] #23
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:57:54 +08:00
+info: 2026-06-20 16:58:04.9615587 +08:00 Saturday L Chat.Server.Worker[0] #22
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:58:04 +08:00
+info: 2026-06-20 16:58:14.9691753 +08:00 Saturday L Chat.Server.Worker[0] #21
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:58:14 +08:00
+info: 2026-06-20 16:58:24.9744236 +08:00 Saturday L Chat.Server.Worker[0] #21
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:58:24 +08:00
+info: 2026-06-20 16:58:34.9825323 +08:00 Saturday L Chat.Server.Worker[0] #21
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:58:34 +08:00
+info: 2026-06-20 16:58:44.9855263 +08:00 Saturday L Chat.Server.Worker[0] #21
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:58:44 +08:00
+info: 2026-06-20 16:58:54.9886135 +08:00 Saturday L Chat.Server.Worker[0] #21
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:58:54 +08:00
+info: 2026-06-20 16:59:05.0012240 +08:00 Saturday L Chat.Server.Worker[0] #21
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:59:05 +08:00
+info: 2026-06-20 16:59:15.0070524 +08:00 Saturday L Chat.Server.Worker[0] #21
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:59:15 +08:00
+info: 2026-06-20 16:59:25.0081363 +08:00 Saturday L Chat.Server.Worker[0] #22
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:59:25 +08:00
+info: 2026-06-20 16:59:35.0205455 +08:00 Saturday L Chat.Server.Worker[0] #22
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:59:35 +08:00
+info: 2026-06-20 16:59:45.0254278 +08:00 Saturday L Chat.Server.Worker[0] #21
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:59:45 +08:00
+info: 2026-06-20 16:59:55.0341744 +08:00 Saturday L Chat.Server.Worker[0] #21
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 16:59:55 +08:00
+info: 2026-06-20 17:00:05.0353465 +08:00 Saturday L Chat.Server.Worker[0] #25
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:00:05 +08:00
+info: 2026-06-20 17:00:15.0487213 +08:00 Saturday L Chat.Server.Worker[0] #25
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:00:15 +08:00
+info: 2026-06-20 17:00:25.0625026 +08:00 Saturday L Chat.Server.Worker[0] #25
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:00:25 +08:00
+info: 2026-06-20 17:00:35.0743935 +08:00 Saturday L Chat.Server.Worker[0] #25
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:00:35 +08:00
+info: 2026-06-20 17:00:45.0846855 +08:00 Saturday L Chat.Server.Worker[0] #22
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:00:45 +08:00
+info: 2026-06-20 17:00:55.1000275 +08:00 Saturday L Chat.Server.Worker[0] #22
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:00:55 +08:00
+info: 2026-06-20 17:01:05.1022940 +08:00 Saturday L Chat.Server.Worker[0] #22
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:01:05 +08:00
+info: 2026-06-20 17:01:15.1042711 +08:00 Saturday L Chat.Server.Worker[0] #22
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:01:15 +08:00
+info: 2026-06-20 17:01:25.1117416 +08:00 Saturday L Chat.Server.Worker[0] #22
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:01:25 +08:00
+info: 2026-06-20 17:01:26.4987702 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[1] #25
+      Request starting HTTP/1.1 POST http://127.0.0.1:5002/api/auth/login - application/json;+charset=utf-8 -
+info: 2026-06-20 17:01:26.4990562 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[0] #25
+      Executing endpoint 'Chat.Server.Controllers.AuthController.Login (Chat.Server)'
+info: 2026-06-20 17:01:26.4991844 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102] #25
+      Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Chat.Application.Dtos.LoginResponse]] Login(Chat.Application.Dtos.LoginRequest) on controller Chat.Server.Controllers.AuthController (Chat.Server).
+info: 2026-06-20 17:01:26.6589069 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.SystemTextJsonResultExecutor[1] #25
+      Executing JsonResult, writing value of type 'Furion.UnifyResult.RESTfulResult`1[[System.Object, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+info: 2026-06-20 17:01:26.6590719 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105] #25
+      Executed action Chat.Server.Controllers.AuthController.Login (Chat.Server) in 159.8572ms
+info: 2026-06-20 17:01:26.6590902 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[1] #25
+      Executed endpoint 'Chat.Server.Controllers.AuthController.Login (Chat.Server)'
+info: 2026-06-20 17:01:26.6591642 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[2] #25
+      Request finished HTTP/1.1 POST http://127.0.0.1:5002/api/auth/login - 200 - application/json;+charset=utf-8 160.4218ms
+info: 2026-06-20 17:01:28.7365503 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[1] #22
+      Request starting HTTP/1.1 GET http://localhost:5002/api/channels - - -
+info: 2026-06-20 17:01:28.7373608 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[0] #22
+      Executing endpoint 'Chat.Server.Controllers.ChannelController.GetChannels (Chat.Server)'
+info: 2026-06-20 17:01:28.7374473 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102] #22
+      Route matched with {action = "GetChannels", controller = "Channel"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[Chat.Application.Dtos.ChannelDto]]] GetChannels() on controller Chat.Server.Controllers.ChannelController (Chat.Server).
+info: 2026-06-20 17:01:28.8481234 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.SystemTextJsonResultExecutor[1] #25
+      Executing JsonResult, writing value of type 'Furion.UnifyResult.RESTfulResult`1[[System.Object, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+info: 2026-06-20 17:01:28.8482942 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105] #25
+      Executed action Chat.Server.Controllers.ChannelController.GetChannels (Chat.Server) in 110.8179ms
+info: 2026-06-20 17:01:28.8483108 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[1] #25
+      Executed endpoint 'Chat.Server.Controllers.ChannelController.GetChannels (Chat.Server)'
+info: 2026-06-20 17:01:28.8484085 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[2] #25
+      Request finished HTTP/1.1 GET http://localhost:5002/api/channels - 200 - application/json;+charset=utf-8 111.8231ms
+info: 2026-06-20 17:01:29.0430992 +08:00 Saturday L Chat.Server.ChatWebSocketPlugin[0] #25
+      [WS] 收到文本消息: {"type":"auth","token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy9...
+info: 2026-06-20 17:01:29.0432425 +08:00 Saturday L Chat.Server.ChatWebSocketPlugin[0] #25
+      [WS] 消息类型: auth
+info: 2026-06-20 17:01:29.0433157 +08:00 Saturday L Chat.Server.ChatWebSocketPlugin[0] #25
+      [WS] 收到认证请求 Token长度=505, 前20字符=eyJhbGciOiJIUzI1NiIs
+info: 2026-06-20 17:01:29.0496228 +08:00 Saturday L Chat.Server.ChatWebSocketPlugin[0] #25
+      [WS] 用户 admin(Id=1) 认证成功
+info: 2026-06-20 17:01:35.1151582 +08:00 Saturday L Chat.Server.Worker[0] #22
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:01:35 +08:00
+info: 2026-06-20 17:01:45.1207004 +08:00 Saturday L Chat.Server.Worker[0] #22
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:01:45 +08:00
+info: 2026-06-20 17:01:55.1349938 +08:00 Saturday L Chat.Server.Worker[0] #22
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:01:55 +08:00
+info: 2026-06-20 17:02:05.1450445 +08:00 Saturday L Chat.Server.Worker[0] #18
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:02:05 +08:00
+info: 2026-06-20 17:02:15.1480672 +08:00 Saturday L Chat.Server.Worker[0] #18
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:02:15 +08:00
+info: 2026-06-20 17:02:25.1536619 +08:00 Saturday L Chat.Server.Worker[0] #19
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:02:25 +08:00
+info: 2026-06-20 17:02:35.1662066 +08:00 Saturday L Chat.Server.Worker[0] #19
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:02:35 +08:00
+info: 2026-06-20 17:02:45.1763024 +08:00 Saturday L Chat.Server.Worker[0] #18
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:02:45 +08:00
+info: 2026-06-20 17:02:55.1860723 +08:00 Saturday L Chat.Server.Worker[0] #17
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:02:55 +08:00
+info: 2026-06-20 17:03:05.1987008 +08:00 Saturday L Chat.Server.Worker[0] #17
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:03:05 +08:00
+info: 2026-06-20 17:03:14.0367105 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[1] #18
+      Request starting HTTP/1.1 POST http://127.0.0.1:5002/api/auth/login - application/json;+charset=utf-8 -
+info: 2026-06-20 17:03:14.0369357 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[0] #18
+      Executing endpoint 'Chat.Server.Controllers.AuthController.Login (Chat.Server)'
+info: 2026-06-20 17:03:14.0370106 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102] #18
+      Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Chat.Application.Dtos.LoginResponse]] Login(Chat.Application.Dtos.LoginRequest) on controller Chat.Server.Controllers.AuthController (Chat.Server).
+info: 2026-06-20 17:03:14.1334053 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1] #18
+      Executing BadRequestObjectResult, writing value of type 'Chat.Application.Dtos.LoginResponse'.
+info: 2026-06-20 17:03:14.1335733 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105] #18
+      Executed action Chat.Server.Controllers.AuthController.Login (Chat.Server) in 96.5351ms
+info: 2026-06-20 17:03:14.1335902 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[1] #18
+      Executed endpoint 'Chat.Server.Controllers.AuthController.Login (Chat.Server)'
+info: 2026-06-20 17:03:14.1526751 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[2] #18
+      Request finished HTTP/1.1 POST http://127.0.0.1:5002/api/auth/login - 400 - application/json;+charset=utf-8 115.9529ms
+info: 2026-06-20 17:03:15.2022758 +08:00 Saturday L Chat.Server.Worker[0] #19
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:03:15 +08:00
+info: 2026-06-20 17:03:18.0941755 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[1] #18
+      Request starting HTTP/1.1 POST http://127.0.0.1:5002/api/auth/login - application/json;+charset=utf-8 -
+info: 2026-06-20 17:03:18.0944284 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[0] #18
+      Executing endpoint 'Chat.Server.Controllers.AuthController.Login (Chat.Server)'
+info: 2026-06-20 17:03:18.0944994 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102] #18
+      Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Chat.Application.Dtos.LoginResponse]] Login(Chat.Application.Dtos.LoginRequest) on controller Chat.Server.Controllers.AuthController (Chat.Server).
+info: 2026-06-20 17:03:18.2018184 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.SystemTextJsonResultExecutor[1] #18
+      Executing JsonResult, writing value of type 'Furion.UnifyResult.RESTfulResult`1[[System.Object, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+info: 2026-06-20 17:03:18.2019330 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105] #18
+      Executed action Chat.Server.Controllers.AuthController.Login (Chat.Server) in 107.4119ms
+info: 2026-06-20 17:03:18.2019446 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[1] #18
+      Executed endpoint 'Chat.Server.Controllers.AuthController.Login (Chat.Server)'
+info: 2026-06-20 17:03:18.2019919 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[2] #18
+      Request finished HTTP/1.1 POST http://127.0.0.1:5002/api/auth/login - 200 - application/json;+charset=utf-8 107.8179ms
+info: 2026-06-20 17:03:20.2617543 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[1] #18
+      Request starting HTTP/1.1 GET http://localhost:5002/api/channels - - -
+info: 2026-06-20 17:03:20.2623103 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[0] #18
+      Executing endpoint 'Chat.Server.Controllers.ChannelController.GetChannels (Chat.Server)'
+info: 2026-06-20 17:03:20.2624021 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102] #18
+      Route matched with {action = "GetChannels", controller = "Channel"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[Chat.Application.Dtos.ChannelDto]]] GetChannels() on controller Chat.Server.Controllers.ChannelController (Chat.Server).
+info: 2026-06-20 17:03:20.3458765 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.SystemTextJsonResultExecutor[1] #19
+      Executing JsonResult, writing value of type 'Furion.UnifyResult.RESTfulResult`1[[System.Object, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+info: 2026-06-20 17:03:20.3459977 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105] #19
+      Executed action Chat.Server.Controllers.ChannelController.GetChannels (Chat.Server) in 83.5707ms
+info: 2026-06-20 17:03:20.3460099 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[1] #19
+      Executed endpoint 'Chat.Server.Controllers.ChannelController.GetChannels (Chat.Server)'
+info: 2026-06-20 17:03:20.3460718 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[2] #19
+      Request finished HTTP/1.1 GET http://localhost:5002/api/channels - 200 - application/json;+charset=utf-8 84.3172ms
+info: 2026-06-20 17:03:20.5642922 +08:00 Saturday L Chat.Server.ChatWebSocketPlugin[0] #18
+      [WS] 收到文本消息: {"type":"auth","token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy9...
+info: 2026-06-20 17:03:20.5643292 +08:00 Saturday L Chat.Server.ChatWebSocketPlugin[0] #18
+      [WS] 消息类型: auth
+info: 2026-06-20 17:03:20.5643518 +08:00 Saturday L Chat.Server.ChatWebSocketPlugin[0] #18
+      [WS] 收到认证请求 Token长度=505, 前20字符=eyJhbGciOiJIUzI1NiIs
+info: 2026-06-20 17:03:20.5680536 +08:00 Saturday L Chat.Server.ChatWebSocketPlugin[0] #18
+      [WS] 用户 admin(Id=1) 认证成功
+info: 2026-06-20 17:03:25.2104851 +08:00 Saturday L Chat.Server.Worker[0] #18
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:03:25 +08:00
+info: 2026-06-20 17:03:26.1051453 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[1] #18
+      Request starting HTTP/1.1 GET http://localhost:5002/api/account/profile - - -
+info: 2026-06-20 17:03:26.1058305 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[0] #18
+      Executing endpoint 'Chat.Server.Controllers.AccountController.GetProfile (Chat.Server)'
+info: 2026-06-20 17:03:26.1059266 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102] #18
+      Route matched with {action = "GetProfile", controller = "Account"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Chat.Application.Dtos.UserProfileDto]] GetProfile() on controller Chat.Server.Controllers.AccountController (Chat.Server).
+info: 2026-06-20 17:03:26.1582222 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.SystemTextJsonResultExecutor[1] #18
+      Executing JsonResult, writing value of type 'Furion.UnifyResult.RESTfulResult`1[[System.Object, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+info: 2026-06-20 17:03:26.1583273 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105] #18
+      Executed action Chat.Server.Controllers.AccountController.GetProfile (Chat.Server) in 52.3764ms
+info: 2026-06-20 17:03:26.1583404 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[1] #18
+      Executed endpoint 'Chat.Server.Controllers.AccountController.GetProfile (Chat.Server)'
+info: 2026-06-20 17:03:26.1732388 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[2] #18
+      Request finished HTTP/1.1 GET http://localhost:5002/api/account/profile - 200 - application/json;+charset=utf-8 68.0816ms
+info: 2026-06-20 17:03:34.3048257 +08:00 Saturday L Chat.Server.ChatWebSocketPlugin[0] #17
+      [WS] 收到文本消息: {"type":"chat","content":"111","toUserId":null,"channelId":null}
+info: 2026-06-20 17:03:34.3048925 +08:00 Saturday L Chat.Server.ChatWebSocketPlugin[0] #17
+      [WS] 消息类型: chat
+fail: 2026-06-20 17:03:34.3101724 +08:00 Saturday L Chat.Server.ChatWebSocketPlugin[0] #17
+      [WS] 聊天消息处理异常      
+      ++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+      MySqlConnector.MySqlException (0x80004005): Unknown column 'room_id' in 'field list'
+         at SqlSugar.MySqlProvider.GetScalarAsync(String sql, SugarParameter[] parameters)
+         at SqlSugar.MySqlProvider.GetScalarAsync(String sql, SugarParameter[] parameters)
+         at SqlSugar.InsertableProvider`1.ExecuteReturnBigIdentityAsync()
+         at Chat.Server.ChatWebSocketPlugin.HandleChatMessage(IWebSocket webSocket, String rawText) in E:\chat1\.NET_Chat\Chat.Server\ChatWebSocketPlugin.cs:line 331
+      ++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+info: 2026-06-20 17:03:35.2210361 +08:00 Saturday L Chat.Server.Worker[0] #17
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:03:35 +08:00
+info: 2026-06-20 17:03:45.2246446 +08:00 Saturday L Chat.Server.Worker[0] #17
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:03:45 +08:00
+info: 2026-06-20 17:03:45.2434298 +08:00 Saturday L Chat.Server.ChatWebSocketPlugin[0] #18
+      [WS] 收到文本消息: {"type":"chat","content":"1","toUserId":null,"channelId":null}
+info: 2026-06-20 17:03:45.2434993 +08:00 Saturday L Chat.Server.ChatWebSocketPlugin[0] #18
+      [WS] 消息类型: chat
+fail: 2026-06-20 17:03:45.2466831 +08:00 Saturday L Chat.Server.ChatWebSocketPlugin[0] #17
+      [WS] 聊天消息处理异常      
+      ++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+      MySqlConnector.MySqlException (0x80004005): Unknown column 'room_id' in 'field list'
+         at SqlSugar.MySqlProvider.GetScalarAsync(String sql, SugarParameter[] parameters)
+         at SqlSugar.MySqlProvider.GetScalarAsync(String sql, SugarParameter[] parameters)
+         at SqlSugar.InsertableProvider`1.ExecuteReturnBigIdentityAsync()
+         at Chat.Server.ChatWebSocketPlugin.HandleChatMessage(IWebSocket webSocket, String rawText) in E:\chat1\.NET_Chat\Chat.Server\ChatWebSocketPlugin.cs:line 331
+      ++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+info: 2026-06-20 17:03:55.2314835 +08:00 Saturday L Chat.Server.Worker[0] #18
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:03:55 +08:00
+info: 2026-06-20 17:04:05.2399684 +08:00 Saturday L Chat.Server.Worker[0] #18
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:04:05 +08:00
+info: 2026-06-20 17:04:15.2515970 +08:00 Saturday L Chat.Server.Worker[0] #18
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:04:15 +08:00
+info: 2026-06-20 17:04:25.2521398 +08:00 Saturday L Chat.Server.Worker[0] #18
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:04:25 +08:00
+info: 2026-06-20 17:04:35.2558600 +08:00 Saturday L Chat.Server.Worker[0] #19
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:04:35 +08:00
+info: 2026-06-20 17:04:45.2607473 +08:00 Saturday L Chat.Server.Worker[0] #18
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:04:45 +08:00
+info: 2026-06-20 17:04:55.2620186 +08:00 Saturday L Chat.Server.Worker[0] #18
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:04:55 +08:00
+info: 2026-06-20 17:05:05.2741239 +08:00 Saturday L Chat.Server.Worker[0] #18
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:05:05 +08:00
+info: 2026-06-20 17:05:15.2816641 +08:00 Saturday L Chat.Server.Worker[0] #18
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:05:15 +08:00
+info: 2026-06-20 17:05:25.2851208 +08:00 Saturday L Chat.Server.Worker[0] #19
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:05:25 +08:00
+info: 2026-06-20 17:05:35.2986338 +08:00 Saturday L Chat.Server.Worker[0] #25
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:05:35 +08:00
+info: 2026-06-20 17:05:45.3034968 +08:00 Saturday L Chat.Server.Worker[0] #19
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:05:45 +08:00
+info: 2026-06-20 17:05:55.3053446 +08:00 Saturday L Chat.Server.Worker[0] #19
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:05:55 +08:00
+info: 2026-06-20 17:06:05.3092150 +08:00 Saturday L Chat.Server.Worker[0] #19
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:06:05 +08:00
+info: 2026-06-20 17:06:15.3216345 +08:00 Saturday L Chat.Server.Worker[0] #19
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:06:15 +08:00
+info: 2026-06-20 17:06:25.3310527 +08:00 Saturday L Chat.Server.Worker[0] #21
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:06:25 +08:00
+info: 2026-06-20 17:06:35.3371671 +08:00 Saturday L Chat.Server.Worker[0] #22
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:06:35 +08:00
+info: 2026-06-20 17:06:45.3526957 +08:00 Saturday L Chat.Server.Worker[0] #22
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:06:45 +08:00
+info: 2026-06-20 17:06:55.3670900 +08:00 Saturday L Chat.Server.Worker[0] #21
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:06:55 +08:00
+info: 2026-06-20 17:07:05.3676653 +08:00 Saturday L Chat.Server.Worker[0] #23
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:07:05 +08:00
+info: 2026-06-20 17:07:15.3689264 +08:00 Saturday L Chat.Server.Worker[0] #23
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:07:15 +08:00
+info: 2026-06-20 17:07:25.3831639 +08:00 Saturday L Chat.Server.Worker[0] #21
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:07:25 +08:00
+info: 2026-06-20 17:07:35.3898465 +08:00 Saturday L Chat.Server.Worker[0] #21
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:07:35 +08:00
+info: 2026-06-20 17:07:45.3991048 +08:00 Saturday L Chat.Server.Worker[0] #24
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:07:45 +08:00
+info: 2026-06-20 17:07:55.4122175 +08:00 Saturday L Chat.Server.Worker[0] #26
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:07:55 +08:00
+info: 2026-06-20 17:08:05.4196932 +08:00 Saturday L Chat.Server.Worker[0] #26
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:08:05 +08:00
+info: 2026-06-20 17:08:15.4258631 +08:00 Saturday L Chat.Server.Worker[0] #26
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:08:15 +08:00
+info: 2026-06-20 17:08:19.4466049 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[1] #24
+      Request starting HTTP/1.1 POST http://127.0.0.1:5002/api/auth/login - application/json;+charset=utf-8 -
+info: 2026-06-20 17:08:19.4469598 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[0] #24
+      Executing endpoint 'Chat.Server.Controllers.AuthController.Login (Chat.Server)'
+info: 2026-06-20 17:08:19.4470556 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102] #24
+      Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Chat.Application.Dtos.LoginResponse]] Login(Chat.Application.Dtos.LoginRequest) on controller Chat.Server.Controllers.AuthController (Chat.Server).
+info: 2026-06-20 17:08:19.5672848 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.SystemTextJsonResultExecutor[1] #3
+      Executing JsonResult, writing value of type 'Furion.UnifyResult.RESTfulResult`1[[System.Object, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+info: 2026-06-20 17:08:19.5674461 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105] #3
+      Executed action Chat.Server.Controllers.AuthController.Login (Chat.Server) in 120.3615ms
+info: 2026-06-20 17:08:19.5674598 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[1] #3
+      Executed endpoint 'Chat.Server.Controllers.AuthController.Login (Chat.Server)'
+info: 2026-06-20 17:08:19.5675297 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[2] #3
+      Request finished HTTP/1.1 POST http://127.0.0.1:5002/api/auth/login - 200 - application/json;+charset=utf-8 120.9284ms
+info: 2026-06-20 17:08:21.6313515 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[1] #3
+      Request starting HTTP/1.1 GET http://localhost:5002/api/channels - - -
+info: 2026-06-20 17:08:21.6317265 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[0] #3
+      Executing endpoint 'Chat.Server.Controllers.ChannelController.GetChannels (Chat.Server)'
+info: 2026-06-20 17:08:21.6317835 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102] #3
+      Route matched with {action = "GetChannels", controller = "Channel"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[Chat.Application.Dtos.ChannelDto]]] GetChannels() on controller Chat.Server.Controllers.ChannelController (Chat.Server).
+info: 2026-06-20 17:08:21.6976192 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.SystemTextJsonResultExecutor[1] #26
+      Executing JsonResult, writing value of type 'Furion.UnifyResult.RESTfulResult`1[[System.Object, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+info: 2026-06-20 17:08:21.6977736 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105] #26
+      Executed action Chat.Server.Controllers.ChannelController.GetChannels (Chat.Server) in 65.965ms
+info: 2026-06-20 17:08:21.6977900 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[1] #26
+      Executed endpoint 'Chat.Server.Controllers.ChannelController.GetChannels (Chat.Server)'
+info: 2026-06-20 17:08:21.6978693 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[2] #26
+      Request finished HTTP/1.1 GET http://localhost:5002/api/channels - 200 - application/json;+charset=utf-8 66.5040ms
+info: 2026-06-20 17:08:21.9331122 +08:00 Saturday L Chat.Server.ChatWebSocketPlugin[0] #3
+      [WS] 收到文本消息: {"type":"auth","token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy9...
+info: 2026-06-20 17:08:21.9331542 +08:00 Saturday L Chat.Server.ChatWebSocketPlugin[0] #3
+      [WS] 消息类型: auth
+info: 2026-06-20 17:08:21.9331817 +08:00 Saturday L Chat.Server.ChatWebSocketPlugin[0] #3
+      [WS] 收到认证请求 Token长度=505, 前20字符=eyJhbGciOiJIUzI1NiIs
+info: 2026-06-20 17:08:21.9363030 +08:00 Saturday L Chat.Server.ChatWebSocketPlugin[0] #3
+      [WS] 用户 admin(Id=1) 认证成功
+info: 2026-06-20 17:08:25.4340050 +08:00 Saturday L Chat.Server.Worker[0] #3
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:08:25 +08:00
+info: 2026-06-20 17:08:28.0244331 +08:00 Saturday L Chat.Server.ChatWebSocketPlugin[0] #3
+      [WS] 收到文本消息: {"type":"chat","content":"111","toUserId":null,"channelId":null}
+info: 2026-06-20 17:08:28.0244870 +08:00 Saturday L Chat.Server.ChatWebSocketPlugin[0] #3
+      [WS] 消息类型: chat
+fail: 2026-06-20 17:08:28.0271275 +08:00 Saturday L Chat.Server.ChatWebSocketPlugin[0] #3
+      [WS] 聊天消息处理异常      
+      ++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+      MySqlConnector.MySqlException (0x80004005): Unknown column 'room_id' in 'field list'
+         at SqlSugar.MySqlProvider.GetScalarAsync(String sql, SugarParameter[] parameters)
+         at SqlSugar.MySqlProvider.GetScalarAsync(String sql, SugarParameter[] parameters)
+         at SqlSugar.InsertableProvider`1.ExecuteReturnBigIdentityAsync()
+         at Chat.Server.ChatWebSocketPlugin.HandleChatMessage(IWebSocket webSocket, String rawText) in E:\chat1\.NET_Chat\Chat.Server\ChatWebSocketPlugin.cs:line 331
+      ++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+info: 2026-06-20 17:08:35.4442949 +08:00 Saturday L Chat.Server.Worker[0] #3
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:08:35 +08:00
+info: 2026-06-20 17:08:45.4535316 +08:00 Saturday L Chat.Server.Worker[0] #24
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:08:45 +08:00
+info: 2026-06-20 17:08:55.4696493 +08:00 Saturday L Chat.Server.Worker[0] #24
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:08:55 +08:00
+info: 2026-06-20 17:09:05.4827736 +08:00 Saturday L Chat.Server.Worker[0] #3
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:09:05 +08:00
+info: 2026-06-20 17:09:15.4928425 +08:00 Saturday L Chat.Server.Worker[0] #3
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:09:15 +08:00
+info: 2026-06-20 17:09:25.5052894 +08:00 Saturday L Chat.Server.Worker[0] #24
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:09:25 +08:00
+info: 2026-06-20 17:09:35.5216680 +08:00 Saturday L Chat.Server.Worker[0] #29
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:09:35 +08:00
+info: 2026-06-20 17:09:45.5346626 +08:00 Saturday L Chat.Server.Worker[0] #29
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:09:45 +08:00
+info: 2026-06-20 17:09:55.5422369 +08:00 Saturday L Chat.Server.Worker[0] #29
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:09:55 +08:00
+info: 2026-06-20 17:10:05.5476616 +08:00 Saturday L Chat.Server.Worker[0] #24
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:10:05 +08:00
+info: 2026-06-20 17:10:15.5534942 +08:00 Saturday L Chat.Server.Worker[0] #29
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:10:15 +08:00
+info: 2026-06-20 17:10:25.5595966 +08:00 Saturday L Chat.Server.Worker[0] #24
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:10:25 +08:00
+info: 2026-06-20 17:10:35.5742680 +08:00 Saturday L Chat.Server.Worker[0] #24
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:10:35 +08:00
+info: 2026-06-20 17:10:45.5873807 +08:00 Saturday L Chat.Server.Worker[0] #24
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:10:45 +08:00
+info: 2026-06-20 17:10:55.5913212 +08:00 Saturday L Chat.Server.Worker[0] #28
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:10:55 +08:00
+info: 2026-06-20 17:11:05.5994806 +08:00 Saturday L Chat.Server.Worker[0] #28
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:11:05 +08:00
+info: 2026-06-20 17:11:15.6049414 +08:00 Saturday L Chat.Server.Worker[0] #28
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:11:15 +08:00
+info: 2026-06-20 17:11:25.6189589 +08:00 Saturday L Chat.Server.Worker[0] #28
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:11:25 +08:00
+info: 2026-06-20 17:11:35.6226328 +08:00 Saturday L Chat.Server.Worker[0] #28
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:11:35 +08:00
+info: 2026-06-20 17:11:45.6291932 +08:00 Saturday L Chat.Server.Worker[0] #16
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:11:45 +08:00
+info: 2026-06-20 17:11:55.6309492 +08:00 Saturday L Chat.Server.Worker[0] #28
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:11:55 +08:00
+info: 2026-06-20 17:12:05.6395430 +08:00 Saturday L Chat.Server.Worker[0] #28
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:12:05 +08:00
+info: 2026-06-20 17:12:15.6409983 +08:00 Saturday L Chat.Server.Worker[0] #28
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:12:15 +08:00
+info: 2026-06-20 17:12:25.6479277 +08:00 Saturday L Chat.Server.Worker[0] #15
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:12:25 +08:00
+info: 2026-06-20 17:12:35.6608160 +08:00 Saturday L Chat.Server.Worker[0] #13
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:12:35 +08:00
+info: 2026-06-20 17:12:45.6695966 +08:00 Saturday L Chat.Server.Worker[0] #13
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:12:45 +08:00
+info: 2026-06-20 17:12:55.6724037 +08:00 Saturday L Chat.Server.Worker[0] #13
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:12:55 +08:00
+info: 2026-06-20 17:13:05.6872531 +08:00 Saturday L Chat.Server.Worker[0] #15
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:13:05 +08:00
+info: 2026-06-20 17:13:15.6980436 +08:00 Saturday L Chat.Server.Worker[0] #12
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:13:15 +08:00
+info: 2026-06-20 17:13:25.7116024 +08:00 Saturday L Chat.Server.Worker[0] #12
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:13:25 +08:00
+info: 2026-06-20 17:13:35.7225075 +08:00 Saturday L Chat.Server.Worker[0] #12
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:13:35 +08:00
+info: 2026-06-20 17:13:45.7340812 +08:00 Saturday L Chat.Server.Worker[0] #15
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:13:45 +08:00
+info: 2026-06-20 17:13:47.0840505 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[1] #15
+      Request starting HTTP/1.1 POST http://127.0.0.1:5002/api/auth/login - application/json;+charset=utf-8 -
+info: 2026-06-20 17:13:47.0843036 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[0] #15
+      Executing endpoint 'Chat.Server.Controllers.AuthController.Login (Chat.Server)'
+info: 2026-06-20 17:13:47.0866549 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102] #15
+      Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Chat.Application.Dtos.LoginResponse]] Login(Chat.Application.Dtos.LoginRequest) on controller Chat.Server.Controllers.AuthController (Chat.Server).
+info: 2026-06-20 17:13:47.2052170 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.SystemTextJsonResultExecutor[1] #15
+      Executing JsonResult, writing value of type 'Furion.UnifyResult.RESTfulResult`1[[System.Object, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+info: 2026-06-20 17:13:47.2053928 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105] #15
+      Executed action Chat.Server.Controllers.AuthController.Login (Chat.Server) in 118.7035ms
+info: 2026-06-20 17:13:47.2054113 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[1] #15
+      Executed endpoint 'Chat.Server.Controllers.AuthController.Login (Chat.Server)'
+info: 2026-06-20 17:13:47.2205969 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[2] #15
+      Request finished HTTP/1.1 POST http://127.0.0.1:5002/api/auth/login - 200 - application/json;+charset=utf-8 136.5394ms
+info: 2026-06-20 17:13:49.2901828 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[1] #15
+      Request starting HTTP/1.1 GET http://localhost:5002/api/channels - - -
+info: 2026-06-20 17:13:49.2911909 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[0] #15
+      Executing endpoint 'Chat.Server.Controllers.ChannelController.GetChannels (Chat.Server)'
+info: 2026-06-20 17:13:49.2912893 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102] #15
+      Route matched with {action = "GetChannels", controller = "Channel"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[Chat.Application.Dtos.ChannelDto]]] GetChannels() on controller Chat.Server.Controllers.ChannelController (Chat.Server).
+info: 2026-06-20 17:13:49.3577768 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.SystemTextJsonResultExecutor[1] #15
+      Executing JsonResult, writing value of type 'Furion.UnifyResult.RESTfulResult`1[[System.Object, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+info: 2026-06-20 17:13:49.3578949 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105] #15
+      Executed action Chat.Server.Controllers.ChannelController.GetChannels (Chat.Server) in 66.5782ms
+info: 2026-06-20 17:13:49.3579078 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[1] #15
+      Executed endpoint 'Chat.Server.Controllers.ChannelController.GetChannels (Chat.Server)'
+info: 2026-06-20 17:13:49.3579502 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[2] #15
+      Request finished HTTP/1.1 GET http://localhost:5002/api/channels - 200 - application/json;+charset=utf-8 67.7723ms
+info: 2026-06-20 17:13:49.3632171 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[1] #12
+      Request starting HTTP/1.1 GET http://localhost:5002/api/chat-records/group/1?pageIndex=1&pageSize=50 - - -
+info: 2026-06-20 17:13:49.3636849 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[0] #12
+      Executing endpoint 'Chat.Server.Controllers.ChatRecordController.GetGroup (Chat.Server)'
+info: 2026-06-20 17:13:49.3665249 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102] #12
+      Route matched with {action = "GetGroup", controller = "ChatRecord"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[Chat.Core.Models.ChatRecord]]] GetGroup(Int32, Int32, Int32) on controller Chat.Server.Controllers.ChatRecordController (Chat.Server).
+info: 2026-06-20 17:13:49.6049867 +08:00 Saturday L Chat.Server.ChatWebSocketPlugin[0] #15
+      [WS] 收到文本消息: {"type":"auth","token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy9...
+info: 2026-06-20 17:13:49.6050272 +08:00 Saturday L Chat.Server.ChatWebSocketPlugin[0] #15
+      [WS] 消息类型: auth
+info: 2026-06-20 17:13:49.6050595 +08:00 Saturday L Chat.Server.ChatWebSocketPlugin[0] #15
+      [WS] 收到认证请求 Token长度=505, 前20字符=eyJhbGciOiJIUzI1NiIs
+info: 2026-06-20 17:13:49.6195065 +08:00 Saturday L Chat.Server.ChatWebSocketPlugin[0] #11
+      [WS] 用户 admin(Id=1) 认证成功
+info: 2026-06-20 17:13:49.6597446 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.SystemTextJsonResultExecutor[1] #12
+      Executing JsonResult, writing value of type 'Furion.UnifyResult.RESTfulResult`1[[System.Object, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+info: 2026-06-20 17:13:49.6691426 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105] #12
+      Executed action Chat.Server.Controllers.ChatRecordController.GetGroup (Chat.Server) in 302.5761ms
+info: 2026-06-20 17:13:49.6691705 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[1] #12
+      Executed endpoint 'Chat.Server.Controllers.ChatRecordController.GetGroup (Chat.Server)'
+info: 2026-06-20 17:13:49.6692328 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[2] #12
+      Request finished HTTP/1.1 GET http://localhost:5002/api/chat-records/group/1?pageIndex=1&pageSize=50 - 200 - application/json;+charset=utf-8 306.0044ms
+info: 2026-06-20 17:13:51.2286945 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[1] #11
+      Request starting HTTP/1.1 GET http://localhost:5002/api/chat-records/group/1?pageIndex=1&pageSize=50 - - -
+info: 2026-06-20 17:13:51.2304798 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[0] #11
+      Executing endpoint 'Chat.Server.Controllers.ChatRecordController.GetGroup (Chat.Server)'
+info: 2026-06-20 17:13:51.2305808 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102] #11
+      Route matched with {action = "GetGroup", controller = "ChatRecord"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[Chat.Core.Models.ChatRecord]]] GetGroup(Int32, Int32, Int32) on controller Chat.Server.Controllers.ChatRecordController (Chat.Server).
+info: 2026-06-20 17:13:51.3577957 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.SystemTextJsonResultExecutor[1] #11
+      Executing JsonResult, writing value of type 'Furion.UnifyResult.RESTfulResult`1[[System.Object, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+info: 2026-06-20 17:13:51.3578965 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105] #11
+      Executed action Chat.Server.Controllers.ChatRecordController.GetGroup (Chat.Server) in 127.2889ms
+info: 2026-06-20 17:13:51.3579097 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[1] #11
+      Executed endpoint 'Chat.Server.Controllers.ChatRecordController.GetGroup (Chat.Server)'
+info: 2026-06-20 17:13:51.3579676 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[2] #11
+      Request finished HTTP/1.1 GET http://localhost:5002/api/chat-records/group/1?pageIndex=1&pageSize=50 - 200 - application/json;+charset=utf-8 129.2733ms
+info: 2026-06-20 17:13:51.3614575 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[1] #11
+      Request starting HTTP/1.1 POST http://localhost:5002/api/chat-records/read - application/json;+charset=utf-8 30
+info: 2026-06-20 17:13:51.3617557 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[0] #11
+      Executing endpoint 'Chat.Server.Controllers.ChatRecordController.MarkRead (Chat.Server)'
+info: 2026-06-20 17:13:51.3639593 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102] #11
+      Route matched with {action = "MarkRead", controller = "ChatRecord"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] MarkRead(Chat.Server.Controllers.MarkReadRequest) on controller Chat.Server.Controllers.ChatRecordController (Chat.Server).
+info: 2026-06-20 17:13:51.4687018 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1] #11
+      Executing ObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ProblemDetails'.
+info: 2026-06-20 17:13:51.4821522 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105] #11
+      Executed action Chat.Server.Controllers.ChatRecordController.MarkRead (Chat.Server) in 118.1485ms
+info: 2026-06-20 17:13:51.4821908 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[1] #11
+      Executed endpoint 'Chat.Server.Controllers.ChatRecordController.MarkRead (Chat.Server)'
+info: 2026-06-20 17:13:51.4823134 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[2] #11
+      Request finished HTTP/1.1 POST http://localhost:5002/api/chat-records/read - 400 - application/problem+json;+charset=utf-8 120.8332ms
+info: 2026-06-20 17:13:55.7379082 +08:00 Saturday L Chat.Server.Worker[0] #11
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:13:55 +08:00
+info: 2026-06-20 17:13:56.3171032 +08:00 Saturday L Chat.Server.ChatWebSocketPlugin[0] #12
+      [WS] 收到文本消息: {"type":"chat","content":"111","toUserId":null,"channelId":1}
+info: 2026-06-20 17:13:56.3171483 +08:00 Saturday L Chat.Server.ChatWebSocketPlugin[0] #12
+      [WS] 消息类型: chat
+info: 2026-06-20 17:13:56.3401050 +08:00 Saturday L Chat.Server.ChatWebSocketPlugin[0] #12
+      [WS] 聊天记录已存储 Id=1 Session=g_1 Room=0 From=1 To=0
+info: 2026-06-20 17:13:57.7075759 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[1] #11
+      Request starting HTTP/1.1 GET http://localhost:5002/api/chat-records/group/2?pageIndex=1&pageSize=50 - - -
+info: 2026-06-20 17:13:57.7081720 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[0] #11
+      Executing endpoint 'Chat.Server.Controllers.ChatRecordController.GetGroup (Chat.Server)'
+info: 2026-06-20 17:13:57.7082550 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102] #11
+      Route matched with {action = "GetGroup", controller = "ChatRecord"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[Chat.Core.Models.ChatRecord]]] GetGroup(Int32, Int32, Int32) on controller Chat.Server.Controllers.ChatRecordController (Chat.Server).
+info: 2026-06-20 17:13:57.8124303 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.SystemTextJsonResultExecutor[1] #11
+      Executing JsonResult, writing value of type 'Furion.UnifyResult.RESTfulResult`1[[System.Object, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+info: 2026-06-20 17:13:57.8125601 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105] #11
+      Executed action Chat.Server.Controllers.ChatRecordController.GetGroup (Chat.Server) in 104.2738ms
+info: 2026-06-20 17:13:57.8125808 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[1] #11
+      Executed endpoint 'Chat.Server.Controllers.ChatRecordController.GetGroup (Chat.Server)'
+info: 2026-06-20 17:13:57.8126419 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[2] #11
+      Request finished HTTP/1.1 GET http://localhost:5002/api/chat-records/group/2?pageIndex=1&pageSize=50 - 200 - application/json;+charset=utf-8 105.0786ms
+info: 2026-06-20 17:13:57.8148102 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[1] #12
+      Request starting HTTP/1.1 POST http://localhost:5002/api/chat-records/read - application/json;+charset=utf-8 30
+info: 2026-06-20 17:13:57.8154440 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[0] #12
+      Executing endpoint 'Chat.Server.Controllers.ChatRecordController.MarkRead (Chat.Server)'
+info: 2026-06-20 17:13:57.8155603 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102] #12
+      Route matched with {action = "MarkRead", controller = "ChatRecord"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] MarkRead(Chat.Server.Controllers.MarkReadRequest) on controller Chat.Server.Controllers.ChatRecordController (Chat.Server).
+info: 2026-06-20 17:13:57.9277376 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1] #12
+      Executing ObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ProblemDetails'.
+info: 2026-06-20 17:13:57.9278665 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105] #12
+      Executed action Chat.Server.Controllers.ChatRecordController.MarkRead (Chat.Server) in 112.2746ms
+info: 2026-06-20 17:13:57.9278806 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[1] #12
+      Executed endpoint 'Chat.Server.Controllers.ChatRecordController.MarkRead (Chat.Server)'
+info: 2026-06-20 17:13:57.9279443 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[2] #12
+      Request finished HTTP/1.1 POST http://localhost:5002/api/chat-records/read - 400 - application/problem+json;+charset=utf-8 113.1228ms
+info: 2026-06-20 17:14:00.0367663 +08:00 Saturday L Chat.Server.ChatWebSocketPlugin[0] #12
+      [WS] 收到文本消息: {"type":"chat","content":"111","toUserId":null,"channelId":2}
+info: 2026-06-20 17:14:00.0368252 +08:00 Saturday L Chat.Server.ChatWebSocketPlugin[0] #12
+      [WS] 消息类型: chat
+info: 2026-06-20 17:14:00.0522362 +08:00 Saturday L Chat.Server.ChatWebSocketPlugin[0] #12
+      [WS] 聊天记录已存储 Id=2 Session=g_2 Room=0 From=1 To=0
+info: 2026-06-20 17:14:01.2996588 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[1] #11
+      Request starting HTTP/1.1 GET http://localhost:5002/api/chat-records/group/1?pageIndex=1&pageSize=50 - - -
+info: 2026-06-20 17:14:01.3001619 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[0] #11
+      Executing endpoint 'Chat.Server.Controllers.ChatRecordController.GetGroup (Chat.Server)'
+info: 2026-06-20 17:14:01.3002974 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102] #11
+      Route matched with {action = "GetGroup", controller = "ChatRecord"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[Chat.Core.Models.ChatRecord]]] GetGroup(Int32, Int32, Int32) on controller Chat.Server.Controllers.ChatRecordController (Chat.Server).
+info: 2026-06-20 17:14:01.4037158 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.SystemTextJsonResultExecutor[1] #11
+      Executing JsonResult, writing value of type 'Furion.UnifyResult.RESTfulResult`1[[System.Object, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+info: 2026-06-20 17:14:01.4070830 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105] #11
+      Executed action Chat.Server.Controllers.ChatRecordController.GetGroup (Chat.Server) in 106.7009ms
+info: 2026-06-20 17:14:01.4071359 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[1] #11
+      Executed endpoint 'Chat.Server.Controllers.ChatRecordController.GetGroup (Chat.Server)'
+info: 2026-06-20 17:14:01.4073041 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[2] #11
+      Request finished HTTP/1.1 GET http://localhost:5002/api/chat-records/group/1?pageIndex=1&pageSize=50 - 200 - application/json;+charset=utf-8 107.5659ms
+info: 2026-06-20 17:14:01.4086368 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[1] #13
+      Request starting HTTP/1.1 POST http://localhost:5002/api/chat-records/read - application/json;+charset=utf-8 30
+info: 2026-06-20 17:14:01.4090683 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[0] #13
+      Executing endpoint 'Chat.Server.Controllers.ChatRecordController.MarkRead (Chat.Server)'
+info: 2026-06-20 17:14:01.4092447 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102] #13
+      Route matched with {action = "MarkRead", controller = "ChatRecord"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] MarkRead(Chat.Server.Controllers.MarkReadRequest) on controller Chat.Server.Controllers.ChatRecordController (Chat.Server).
+info: 2026-06-20 17:14:01.5054441 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1] #13
+      Executing ObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ProblemDetails'.
+info: 2026-06-20 17:14:01.5055446 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105] #13
+      Executed action Chat.Server.Controllers.ChatRecordController.MarkRead (Chat.Server) in 96.2521ms
+info: 2026-06-20 17:14:01.5055590 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[1] #13
+      Executed endpoint 'Chat.Server.Controllers.ChatRecordController.MarkRead (Chat.Server)'
+info: 2026-06-20 17:14:01.5055973 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[2] #13
+      Request finished HTTP/1.1 POST http://localhost:5002/api/chat-records/read - 400 - application/problem+json;+charset=utf-8 96.9684ms
+info: 2026-06-20 17:14:04.8411957 +08:00 Saturday L Chat.Server.ChatWebSocketPlugin[0] #13
+      [WS] 收到文本消息: {"type":"chat","content":"222","toUserId":null,"channelId":1}
+info: 2026-06-20 17:14:04.8412406 +08:00 Saturday L Chat.Server.ChatWebSocketPlugin[0] #13
+      [WS] 消息类型: chat
+info: 2026-06-20 17:14:04.8551960 +08:00 Saturday L Chat.Server.ChatWebSocketPlugin[0] #13
+      [WS] 聊天记录已存储 Id=3 Session=g_1 Room=0 From=1 To=0
+info: 2026-06-20 17:14:05.7477449 +08:00 Saturday L Chat.Server.Worker[0] #11
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:14:05 +08:00
+info: 2026-06-20 17:14:06.2474433 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[1] #11
+      Request starting HTTP/1.1 GET http://localhost:5002/api/chat-records/group/2?pageIndex=1&pageSize=50 - - -
+info: 2026-06-20 17:14:06.2481933 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[0] #11
+      Executing endpoint 'Chat.Server.Controllers.ChatRecordController.GetGroup (Chat.Server)'
+info: 2026-06-20 17:14:06.2483400 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102] #11
+      Route matched with {action = "GetGroup", controller = "ChatRecord"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[Chat.Core.Models.ChatRecord]]] GetGroup(Int32, Int32, Int32) on controller Chat.Server.Controllers.ChatRecordController (Chat.Server).
+info: 2026-06-20 17:14:06.3732900 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.SystemTextJsonResultExecutor[1] #11
+      Executing JsonResult, writing value of type 'Furion.UnifyResult.RESTfulResult`1[[System.Object, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+info: 2026-06-20 17:14:06.3734878 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105] #11
+      Executed action Chat.Server.Controllers.ChatRecordController.GetGroup (Chat.Server) in 125.0535ms
+info: 2026-06-20 17:14:06.3735166 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[1] #11
+      Executed endpoint 'Chat.Server.Controllers.ChatRecordController.GetGroup (Chat.Server)'
+info: 2026-06-20 17:14:06.3735640 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[2] #11
+      Request finished HTTP/1.1 GET http://localhost:5002/api/chat-records/group/2?pageIndex=1&pageSize=50 - 200 - application/json;+charset=utf-8 126.1197ms
+info: 2026-06-20 17:14:06.3752696 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[1] #12
+      Request starting HTTP/1.1 POST http://localhost:5002/api/chat-records/read - application/json;+charset=utf-8 30
+info: 2026-06-20 17:14:06.3756474 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[0] #12
+      Executing endpoint 'Chat.Server.Controllers.ChatRecordController.MarkRead (Chat.Server)'
+info: 2026-06-20 17:14:06.3757116 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102] #12
+      Route matched with {action = "MarkRead", controller = "ChatRecord"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] MarkRead(Chat.Server.Controllers.MarkReadRequest) on controller Chat.Server.Controllers.ChatRecordController (Chat.Server).
+info: 2026-06-20 17:14:06.5106965 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1] #12
+      Executing ObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ProblemDetails'.
+info: 2026-06-20 17:14:06.5108325 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105] #12
+      Executed action Chat.Server.Controllers.ChatRecordController.MarkRead (Chat.Server) in 135.0826ms
+info: 2026-06-20 17:14:06.5108520 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[1] #12
+      Executed endpoint 'Chat.Server.Controllers.ChatRecordController.MarkRead (Chat.Server)'
+info: 2026-06-20 17:14:06.5108970 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[2] #12
+      Request finished HTTP/1.1 POST http://localhost:5002/api/chat-records/read - 400 - application/problem+json;+charset=utf-8 135.6207ms
+info: 2026-06-20 17:14:15.7511523 +08:00 Saturday L Chat.Server.Worker[0] #11
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:14:15 +08:00
+info: 2026-06-20 17:14:25.7516013 +08:00 Saturday L Chat.Server.Worker[0] #11
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:14:25 +08:00
+info: 2026-06-20 17:14:35.7590004 +08:00 Saturday L Chat.Server.Worker[0] #14
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:14:35 +08:00
+info: 2026-06-20 17:14:45.7623412 +08:00 Saturday L Chat.Server.Worker[0] #14
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:14:45 +08:00
+info: 2026-06-20 17:14:49.1822045 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[1] #24
+      Request starting HTTP/1.1 POST http://127.0.0.1:5002/api/auth/login - application/json;+charset=utf-8 -
+info: 2026-06-20 17:14:49.1823141 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[0] #24
+      Executing endpoint 'Chat.Server.Controllers.AuthController.Login (Chat.Server)'
+info: 2026-06-20 17:14:49.1823647 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102] #24
+      Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Chat.Application.Dtos.LoginResponse]] Login(Chat.Application.Dtos.LoginRequest) on controller Chat.Server.Controllers.AuthController (Chat.Server).
+info: 2026-06-20 17:14:49.2895694 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.SystemTextJsonResultExecutor[1] #24
+      Executing JsonResult, writing value of type 'Furion.UnifyResult.RESTfulResult`1[[System.Object, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+info: 2026-06-20 17:14:49.2897229 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105] #24
+      Executed action Chat.Server.Controllers.AuthController.Login (Chat.Server) in 107.3306ms
+info: 2026-06-20 17:14:49.2897436 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[1] #24
+      Executed endpoint 'Chat.Server.Controllers.AuthController.Login (Chat.Server)'
+info: 2026-06-20 17:14:49.2898008 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[2] #24
+      Request finished HTTP/1.1 POST http://127.0.0.1:5002/api/auth/login - 200 - application/json;+charset=utf-8 107.5940ms
+info: 2026-06-20 17:14:51.3473354 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[1] #14
+      Request starting HTTP/1.1 GET http://localhost:5002/api/channels - - -
+info: 2026-06-20 17:14:51.3476457 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[0] #14
+      Executing endpoint 'Chat.Server.Controllers.ChannelController.GetChannels (Chat.Server)'
+info: 2026-06-20 17:14:51.3476877 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102] #14
+      Route matched with {action = "GetChannels", controller = "Channel"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[Chat.Application.Dtos.ChannelDto]]] GetChannels() on controller Chat.Server.Controllers.ChannelController (Chat.Server).
+info: 2026-06-20 17:14:51.4388434 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.SystemTextJsonResultExecutor[1] #14
+      Executing JsonResult, writing value of type 'Furion.UnifyResult.RESTfulResult`1[[System.Object, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+info: 2026-06-20 17:14:51.4389769 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105] #14
+      Executed action Chat.Server.Controllers.ChannelController.GetChannels (Chat.Server) in 91.2657ms
+info: 2026-06-20 17:14:51.4389952 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[1] #14
+      Executed endpoint 'Chat.Server.Controllers.ChannelController.GetChannels (Chat.Server)'
+info: 2026-06-20 17:14:51.4390427 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[2] #14
+      Request finished HTTP/1.1 GET http://localhost:5002/api/channels - 200 - application/json;+charset=utf-8 91.7059ms
+info: 2026-06-20 17:14:51.4443947 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[1] #3
+      Request starting HTTP/1.1 GET http://localhost:5002/api/chat-records/group/1?pageIndex=1&pageSize=50 - - -
+info: 2026-06-20 17:14:51.4447101 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[0] #3
+      Executing endpoint 'Chat.Server.Controllers.ChatRecordController.GetGroup (Chat.Server)'
+info: 2026-06-20 17:14:51.4447588 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102] #3
+      Route matched with {action = "GetGroup", controller = "ChatRecord"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[Chat.Core.Models.ChatRecord]]] GetGroup(Int32, Int32, Int32) on controller Chat.Server.Controllers.ChatRecordController (Chat.Server).
+info: 2026-06-20 17:14:51.6655475 +08:00 Saturday L Chat.Server.ChatWebSocketPlugin[0] #23
+      [WS] 收到文本消息: {"type":"auth","token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJodHRwOi8vc2NoZW1hcy54bWxzb2FwLm9yZy9...
+info: 2026-06-20 17:14:51.6656071 +08:00 Saturday L Chat.Server.ChatWebSocketPlugin[0] #23
+      [WS] 消息类型: auth
+info: 2026-06-20 17:14:51.6656568 +08:00 Saturday L Chat.Server.ChatWebSocketPlugin[0] #23
+      [WS] 收到认证请求 Token长度=505, 前20字符=eyJhbGciOiJIUzI1NiIs
+info: 2026-06-20 17:14:51.6696413 +08:00 Saturday L Chat.Server.ChatWebSocketPlugin[0] #23
+      [WS] 用户 admin(Id=1) 认证成功
+info: 2026-06-20 17:14:51.7789720 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.SystemTextJsonResultExecutor[1] #3
+      Executing JsonResult, writing value of type 'Furion.UnifyResult.RESTfulResult`1[[System.Object, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+info: 2026-06-20 17:14:51.7790740 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105] #3
+      Executed action Chat.Server.Controllers.ChatRecordController.GetGroup (Chat.Server) in 334.2866ms
+info: 2026-06-20 17:14:51.7790881 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[1] #3
+      Executed endpoint 'Chat.Server.Controllers.ChatRecordController.GetGroup (Chat.Server)'
+info: 2026-06-20 17:14:51.8002546 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[2] #3
+      Request finished HTTP/1.1 GET http://localhost:5002/api/chat-records/group/1?pageIndex=1&pageSize=50 - 200 - application/json;+charset=utf-8 355.8368ms
+info: 2026-06-20 17:14:53.0780681 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[1] #3
+      Request starting HTTP/1.1 GET http://localhost:5002/api/chat-records/group/2?pageIndex=1&pageSize=50 - - -
+info: 2026-06-20 17:14:53.0784664 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[0] #3
+      Executing endpoint 'Chat.Server.Controllers.ChatRecordController.GetGroup (Chat.Server)'
+info: 2026-06-20 17:14:53.0785219 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102] #3
+      Route matched with {action = "GetGroup", controller = "ChatRecord"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[Chat.Core.Models.ChatRecord]]] GetGroup(Int32, Int32, Int32) on controller Chat.Server.Controllers.ChatRecordController (Chat.Server).
+info: 2026-06-20 17:14:53.1682810 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.SystemTextJsonResultExecutor[1] #3
+      Executing JsonResult, writing value of type 'Furion.UnifyResult.RESTfulResult`1[[System.Object, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+info: 2026-06-20 17:14:53.1683929 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105] #3
+      Executed action Chat.Server.Controllers.ChatRecordController.GetGroup (Chat.Server) in 89.8356ms
+info: 2026-06-20 17:14:53.1684080 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[1] #3
+      Executed endpoint 'Chat.Server.Controllers.ChatRecordController.GetGroup (Chat.Server)'
+info: 2026-06-20 17:14:53.1684403 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[2] #3
+      Request finished HTTP/1.1 GET http://localhost:5002/api/chat-records/group/2?pageIndex=1&pageSize=50 - 200 - application/json;+charset=utf-8 90.3677ms
+info: 2026-06-20 17:14:53.1714122 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[1] #3
+      Request starting HTTP/1.1 POST http://localhost:5002/api/chat-records/read - application/json;+charset=utf-8 30
+info: 2026-06-20 17:14:53.1716467 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[0] #3
+      Executing endpoint 'Chat.Server.Controllers.ChatRecordController.MarkRead (Chat.Server)'
+info: 2026-06-20 17:14:53.1716838 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102] #3
+      Route matched with {action = "MarkRead", controller = "ChatRecord"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] MarkRead(Chat.Server.Controllers.MarkReadRequest) on controller Chat.Server.Controllers.ChatRecordController (Chat.Server).
+info: 2026-06-20 17:14:53.2558715 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1] #3
+      Executing ObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ProblemDetails'.
+info: 2026-06-20 17:14:53.2560372 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105] #3
+      Executed action Chat.Server.Controllers.ChatRecordController.MarkRead (Chat.Server) in 84.3273ms
+info: 2026-06-20 17:14:53.2560585 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[1] #3
+      Executed endpoint 'Chat.Server.Controllers.ChatRecordController.MarkRead (Chat.Server)'
+info: 2026-06-20 17:14:53.2561182 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[2] #3
+      Request finished HTTP/1.1 POST http://localhost:5002/api/chat-records/read - 400 - application/problem+json;+charset=utf-8 84.6955ms
+info: 2026-06-20 17:14:53.9147309 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[1] #14
+      Request starting HTTP/1.1 GET http://localhost:5002/api/chat-records/group/1?pageIndex=1&pageSize=50 - - -
+info: 2026-06-20 17:14:53.9153224 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[0] #14
+      Executing endpoint 'Chat.Server.Controllers.ChatRecordController.GetGroup (Chat.Server)'
+info: 2026-06-20 17:14:53.9153887 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102] #14
+      Route matched with {action = "GetGroup", controller = "ChatRecord"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[Chat.Core.Models.ChatRecord]]] GetGroup(Int32, Int32, Int32) on controller Chat.Server.Controllers.ChatRecordController (Chat.Server).
+info: 2026-06-20 17:14:54.0568361 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.SystemTextJsonResultExecutor[1] #14
+      Executing JsonResult, writing value of type 'Furion.UnifyResult.RESTfulResult`1[[System.Object, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+info: 2026-06-20 17:14:54.0569290 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105] #14
+      Executed action Chat.Server.Controllers.ChatRecordController.GetGroup (Chat.Server) in 141.5153ms
+info: 2026-06-20 17:14:54.0569413 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[1] #14
+      Executed endpoint 'Chat.Server.Controllers.ChatRecordController.GetGroup (Chat.Server)'
+info: 2026-06-20 17:14:54.0569692 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[2] #14
+      Request finished HTTP/1.1 GET http://localhost:5002/api/chat-records/group/1?pageIndex=1&pageSize=50 - 200 - application/json;+charset=utf-8 142.2425ms
+info: 2026-06-20 17:14:54.0577460 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[1] #23
+      Request starting HTTP/1.1 POST http://localhost:5002/api/chat-records/read - application/json;+charset=utf-8 30
+info: 2026-06-20 17:14:54.0580049 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[0] #23
+      Executing endpoint 'Chat.Server.Controllers.ChatRecordController.MarkRead (Chat.Server)'
+info: 2026-06-20 17:14:54.0580375 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102] #23
+      Route matched with {action = "MarkRead", controller = "ChatRecord"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] MarkRead(Chat.Server.Controllers.MarkReadRequest) on controller Chat.Server.Controllers.ChatRecordController (Chat.Server).
+info: 2026-06-20 17:14:54.1495862 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1] #23
+      Executing ObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ProblemDetails'.
+info: 2026-06-20 17:14:54.1496821 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105] #23
+      Executed action Chat.Server.Controllers.ChatRecordController.MarkRead (Chat.Server) in 91.6271ms
+info: 2026-06-20 17:14:54.1496939 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[1] #23
+      Executed endpoint 'Chat.Server.Controllers.ChatRecordController.MarkRead (Chat.Server)'
+info: 2026-06-20 17:14:54.1497279 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[2] #23
+      Request finished HTTP/1.1 POST http://localhost:5002/api/chat-records/read - 400 - application/problem+json;+charset=utf-8 91.9768ms
+info: 2026-06-20 17:14:54.6269040 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[1] #23
+      Request starting HTTP/1.1 GET http://localhost:5002/api/chat-records/group/2?pageIndex=1&pageSize=50 - - -
+info: 2026-06-20 17:14:54.6272612 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[0] #23
+      Executing endpoint 'Chat.Server.Controllers.ChatRecordController.GetGroup (Chat.Server)'
+info: 2026-06-20 17:14:54.6273198 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102] #23
+      Route matched with {action = "GetGroup", controller = "ChatRecord"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[Chat.Core.Models.ChatRecord]]] GetGroup(Int32, Int32, Int32) on controller Chat.Server.Controllers.ChatRecordController (Chat.Server).
+info: 2026-06-20 17:14:54.7224715 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.SystemTextJsonResultExecutor[1] #23
+      Executing JsonResult, writing value of type 'Furion.UnifyResult.RESTfulResult`1[[System.Object, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+info: 2026-06-20 17:14:54.7225641 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105] #23
+      Executed action Chat.Server.Controllers.ChatRecordController.GetGroup (Chat.Server) in 95.2225ms
+info: 2026-06-20 17:14:54.7225765 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[1] #23
+      Executed endpoint 'Chat.Server.Controllers.ChatRecordController.GetGroup (Chat.Server)'
+info: 2026-06-20 17:14:54.7226398 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[2] #23
+      Request finished HTTP/1.1 GET http://localhost:5002/api/chat-records/group/2?pageIndex=1&pageSize=50 - 200 - application/json;+charset=utf-8 95.7239ms
+info: 2026-06-20 17:14:54.7233397 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[1] #23
+      Request starting HTTP/1.1 POST http://localhost:5002/api/chat-records/read - application/json;+charset=utf-8 30
+info: 2026-06-20 17:14:54.7235901 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[0] #23
+      Executing endpoint 'Chat.Server.Controllers.ChatRecordController.MarkRead (Chat.Server)'
+info: 2026-06-20 17:14:54.7236273 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102] #23
+      Route matched with {action = "MarkRead", controller = "ChatRecord"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] MarkRead(Chat.Server.Controllers.MarkReadRequest) on controller Chat.Server.Controllers.ChatRecordController (Chat.Server).
+info: 2026-06-20 17:14:54.8184759 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1] #23
+      Executing ObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ProblemDetails'.
+info: 2026-06-20 17:14:54.8185767 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105] #23
+      Executed action Chat.Server.Controllers.ChatRecordController.MarkRead (Chat.Server) in 94.9276ms
+info: 2026-06-20 17:14:54.8185914 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[1] #23
+      Executed endpoint 'Chat.Server.Controllers.ChatRecordController.MarkRead (Chat.Server)'
+info: 2026-06-20 17:14:54.8186284 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[2] #23
+      Request finished HTTP/1.1 POST http://localhost:5002/api/chat-records/read - 400 - application/problem+json;+charset=utf-8 95.2830ms
+info: 2026-06-20 17:14:55.2860416 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[1] #14
+      Request starting HTTP/1.1 GET http://localhost:5002/api/chat-records/group/1?pageIndex=1&pageSize=50 - - -
+info: 2026-06-20 17:14:55.2864708 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[0] #14
+      Executing endpoint 'Chat.Server.Controllers.ChatRecordController.GetGroup (Chat.Server)'
+info: 2026-06-20 17:14:55.2865334 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102] #14
+      Route matched with {action = "GetGroup", controller = "ChatRecord"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[Chat.Core.Models.ChatRecord]]] GetGroup(Int32, Int32, Int32) on controller Chat.Server.Controllers.ChatRecordController (Chat.Server).
+info: 2026-06-20 17:14:55.4025062 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.SystemTextJsonResultExecutor[1] #14
+      Executing JsonResult, writing value of type 'Furion.UnifyResult.RESTfulResult`1[[System.Object, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+info: 2026-06-20 17:14:55.4026168 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105] #14
+      Executed action Chat.Server.Controllers.ChatRecordController.GetGroup (Chat.Server) in 116.0579ms
+info: 2026-06-20 17:14:55.4026309 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[1] #14
+      Executed endpoint 'Chat.Server.Controllers.ChatRecordController.GetGroup (Chat.Server)'
+info: 2026-06-20 17:14:55.4026651 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[2] #14
+      Request finished HTTP/1.1 GET http://localhost:5002/api/chat-records/group/1?pageIndex=1&pageSize=50 - 200 - application/json;+charset=utf-8 116.6233ms
+info: 2026-06-20 17:14:55.4035047 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[1] #3
+      Request starting HTTP/1.1 POST http://localhost:5002/api/chat-records/read - application/json;+charset=utf-8 30
+info: 2026-06-20 17:14:55.4037436 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[0] #3
+      Executing endpoint 'Chat.Server.Controllers.ChatRecordController.MarkRead (Chat.Server)'
+info: 2026-06-20 17:14:55.4037793 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102] #3
+      Route matched with {action = "MarkRead", controller = "ChatRecord"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] MarkRead(Chat.Server.Controllers.MarkReadRequest) on controller Chat.Server.Controllers.ChatRecordController (Chat.Server).
+info: 2026-06-20 17:14:55.5049293 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1] #3
+      Executing ObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ProblemDetails'.
+info: 2026-06-20 17:14:55.5050204 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105] #3
+      Executed action Chat.Server.Controllers.ChatRecordController.MarkRead (Chat.Server) in 101.2224ms
+info: 2026-06-20 17:14:55.5050320 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[1] #3
+      Executed endpoint 'Chat.Server.Controllers.ChatRecordController.MarkRead (Chat.Server)'
+info: 2026-06-20 17:14:55.5050646 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[2] #3
+      Request finished HTTP/1.1 POST http://localhost:5002/api/chat-records/read - 400 - application/problem+json;+charset=utf-8 101.5564ms
+info: 2026-06-20 17:14:55.7760878 +08:00 Saturday L Chat.Server.Worker[0] #3
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:14:55 +08:00
+info: 2026-06-20 17:14:56.1295905 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[1] #14
+      Request starting HTTP/1.1 GET http://localhost:5002/api/chat-records/group/2?pageIndex=1&pageSize=50 - - -
+info: 2026-06-20 17:14:56.1304255 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[0] #14
+      Executing endpoint 'Chat.Server.Controllers.ChatRecordController.GetGroup (Chat.Server)'
+info: 2026-06-20 17:14:56.1304715 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102] #14
+      Route matched with {action = "GetGroup", controller = "ChatRecord"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[Chat.Core.Models.ChatRecord]]] GetGroup(Int32, Int32, Int32) on controller Chat.Server.Controllers.ChatRecordController (Chat.Server).
+info: 2026-06-20 17:14:56.2250792 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.SystemTextJsonResultExecutor[1] #14
+      Executing JsonResult, writing value of type 'Furion.UnifyResult.RESTfulResult`1[[System.Object, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+info: 2026-06-20 17:14:56.2251711 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105] #14
+      Executed action Chat.Server.Controllers.ChatRecordController.GetGroup (Chat.Server) in 94.6779ms
+info: 2026-06-20 17:14:56.2251829 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[1] #14
+      Executed endpoint 'Chat.Server.Controllers.ChatRecordController.GetGroup (Chat.Server)'
+info: 2026-06-20 17:14:56.2252113 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[2] #14
+      Request finished HTTP/1.1 GET http://localhost:5002/api/chat-records/group/2?pageIndex=1&pageSize=50 - 200 - application/json;+charset=utf-8 95.6208ms
+info: 2026-06-20 17:14:56.2258319 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[1] #14
+      Request starting HTTP/1.1 POST http://localhost:5002/api/chat-records/read - application/json;+charset=utf-8 30
+info: 2026-06-20 17:14:56.2260494 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[0] #14
+      Executing endpoint 'Chat.Server.Controllers.ChatRecordController.MarkRead (Chat.Server)'
+info: 2026-06-20 17:14:56.2260836 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102] #14
+      Route matched with {action = "MarkRead", controller = "ChatRecord"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] MarkRead(Chat.Server.Controllers.MarkReadRequest) on controller Chat.Server.Controllers.ChatRecordController (Chat.Server).
+info: 2026-06-20 17:14:56.3165896 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1] #14
+      Executing ObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ProblemDetails'.
+info: 2026-06-20 17:14:56.3166836 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105] #14
+      Executed action Chat.Server.Controllers.ChatRecordController.MarkRead (Chat.Server) in 90.5825ms
+info: 2026-06-20 17:14:56.3166957 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[1] #14
+      Executed endpoint 'Chat.Server.Controllers.ChatRecordController.MarkRead (Chat.Server)'
+info: 2026-06-20 17:14:56.3167267 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[2] #14
+      Request finished HTTP/1.1 POST http://localhost:5002/api/chat-records/read - 400 - application/problem+json;+charset=utf-8 90.8882ms
+info: 2026-06-20 17:14:56.6560019 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[1] #3
+      Request starting HTTP/1.1 GET http://localhost:5002/api/chat-records/group/1?pageIndex=1&pageSize=50 - - -
+info: 2026-06-20 17:14:56.6571541 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[0] #3
+      Executing endpoint 'Chat.Server.Controllers.ChatRecordController.GetGroup (Chat.Server)'
+info: 2026-06-20 17:14:56.6572102 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102] #3
+      Route matched with {action = "GetGroup", controller = "ChatRecord"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[Chat.Core.Models.ChatRecord]]] GetGroup(Int32, Int32, Int32) on controller Chat.Server.Controllers.ChatRecordController (Chat.Server).
+info: 2026-06-20 17:14:56.7478589 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.SystemTextJsonResultExecutor[1] #3
+      Executing JsonResult, writing value of type 'Furion.UnifyResult.RESTfulResult`1[[System.Object, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+info: 2026-06-20 17:14:56.7479514 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105] #3
+      Executed action Chat.Server.Controllers.ChatRecordController.GetGroup (Chat.Server) in 90.7191ms
+info: 2026-06-20 17:14:56.7479634 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[1] #3
+      Executed endpoint 'Chat.Server.Controllers.ChatRecordController.GetGroup (Chat.Server)'
+info: 2026-06-20 17:14:56.7479914 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[2] #3
+      Request finished HTTP/1.1 GET http://localhost:5002/api/chat-records/group/1?pageIndex=1&pageSize=50 - 200 - application/json;+charset=utf-8 91.9904ms
+info: 2026-06-20 17:14:56.7486755 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[1] #23
+      Request starting HTTP/1.1 POST http://localhost:5002/api/chat-records/read - application/json;+charset=utf-8 30
+info: 2026-06-20 17:14:56.7492796 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[0] #23
+      Executing endpoint 'Chat.Server.Controllers.ChatRecordController.MarkRead (Chat.Server)'
+info: 2026-06-20 17:14:56.7493207 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102] #23
+      Route matched with {action = "MarkRead", controller = "ChatRecord"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] MarkRead(Chat.Server.Controllers.MarkReadRequest) on controller Chat.Server.Controllers.ChatRecordController (Chat.Server).
+info: 2026-06-20 17:14:56.8425902 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1] #23
+      Executing ObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ProblemDetails'.
+info: 2026-06-20 17:14:56.8426834 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105] #23
+      Executed action Chat.Server.Controllers.ChatRecordController.MarkRead (Chat.Server) in 93.3429ms
+info: 2026-06-20 17:14:56.8426963 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[1] #23
+      Executed endpoint 'Chat.Server.Controllers.ChatRecordController.MarkRead (Chat.Server)'
+info: 2026-06-20 17:14:56.8427297 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[2] #23
+      Request finished HTTP/1.1 POST http://localhost:5002/api/chat-records/read - 400 - application/problem+json;+charset=utf-8 94.0498ms
+info: 2026-06-20 17:14:57.1125272 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[1] #14
+      Request starting HTTP/1.1 GET http://localhost:5002/api/chat-records/group/2?pageIndex=1&pageSize=50 - - -
+info: 2026-06-20 17:14:57.1127950 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[0] #14
+      Executing endpoint 'Chat.Server.Controllers.ChatRecordController.GetGroup (Chat.Server)'
+info: 2026-06-20 17:14:57.1128386 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102] #14
+      Route matched with {action = "GetGroup", controller = "ChatRecord"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.List`1[Chat.Core.Models.ChatRecord]]] GetGroup(Int32, Int32, Int32) on controller Chat.Server.Controllers.ChatRecordController (Chat.Server).
+info: 2026-06-20 17:14:57.2006681 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.SystemTextJsonResultExecutor[1] #23
+      Executing JsonResult, writing value of type 'Furion.UnifyResult.RESTfulResult`1[[System.Object, System.Private.CoreLib, Version=9.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+info: 2026-06-20 17:14:57.2007753 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105] #23
+      Executed action Chat.Server.Controllers.ChatRecordController.GetGroup (Chat.Server) in 87.8991ms
+info: 2026-06-20 17:14:57.2008009 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[1] #23
+      Executed endpoint 'Chat.Server.Controllers.ChatRecordController.GetGroup (Chat.Server)'
+info: 2026-06-20 17:14:57.2008444 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[2] #23
+      Request finished HTTP/1.1 GET http://localhost:5002/api/chat-records/group/2?pageIndex=1&pageSize=50 - 200 - application/json;+charset=utf-8 88.3149ms
+info: 2026-06-20 17:14:57.2016093 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[1] #23
+      Request starting HTTP/1.1 POST http://localhost:5002/api/chat-records/read - application/json;+charset=utf-8 30
+info: 2026-06-20 17:14:57.2017837 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[0] #23
+      Executing endpoint 'Chat.Server.Controllers.ChatRecordController.MarkRead (Chat.Server)'
+info: 2026-06-20 17:14:57.2018230 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[102] #23
+      Route matched with {action = "MarkRead", controller = "ChatRecord"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] MarkRead(Chat.Server.Controllers.MarkReadRequest) on controller Chat.Server.Controllers.ChatRecordController (Chat.Server).
+info: 2026-06-20 17:14:57.2976702 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ObjectResultExecutor[1] #23
+      Executing ObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ProblemDetails'.
+info: 2026-06-20 17:14:57.2977646 +08:00 Saturday L Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker[105] #23
+      Executed action Chat.Server.Controllers.ChatRecordController.MarkRead (Chat.Server) in 95.9221ms
+info: 2026-06-20 17:14:57.2977756 +08:00 Saturday L Microsoft.AspNetCore.Routing.EndpointMiddleware[1] #23
+      Executed endpoint 'Chat.Server.Controllers.ChatRecordController.MarkRead (Chat.Server)'
+info: 2026-06-20 17:14:57.2978075 +08:00 Saturday L Microsoft.AspNetCore.Hosting.Diagnostics[2] #23
+      Request finished HTTP/1.1 POST http://localhost:5002/api/chat-records/read - 400 - application/problem+json;+charset=utf-8 96.1937ms
+info: 2026-06-20 17:15:05.7835239 +08:00 Saturday L Chat.Server.Worker[0] #14
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:15:05 +08:00
+info: 2026-06-20 17:15:15.7953946 +08:00 Saturday L Chat.Server.Worker[0] #11
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:15:15 +08:00
+info: 2026-06-20 17:15:25.7989275 +08:00 Saturday L Chat.Server.Worker[0] #24
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:15:25 +08:00
+info: 2026-06-20 17:15:35.8102428 +08:00 Saturday L Chat.Server.Worker[0] #24
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:15:35 +08:00
+info: 2026-06-20 17:15:45.8148961 +08:00 Saturday L Chat.Server.Worker[0] #24
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:15:45 +08:00
+info: 2026-06-20 17:15:55.8284453 +08:00 Saturday L Chat.Server.Worker[0] #24
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:15:55 +08:00
+info: 2026-06-20 17:16:05.8318952 +08:00 Saturday L Chat.Server.Worker[0] #24
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:16:05 +08:00
+info: 2026-06-20 17:16:15.8345272 +08:00 Saturday L Chat.Server.Worker[0] #24
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:16:15 +08:00
+info: 2026-06-20 17:16:25.8445523 +08:00 Saturday L Chat.Server.Worker[0] #24
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:16:25 +08:00
+info: 2026-06-20 17:16:35.8450556 +08:00 Saturday L Chat.Server.Worker[0] #24
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:16:35 +08:00
+info: 2026-06-20 17:16:45.8476997 +08:00 Saturday L Chat.Server.Worker[0] #24
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:16:45 +08:00
+info: 2026-06-20 17:16:55.8553528 +08:00 Saturday L Chat.Server.Worker[0] #11
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:16:55 +08:00
+info: 2026-06-20 17:17:05.8595675 +08:00 Saturday L Chat.Server.Worker[0] #11
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:17:05 +08:00
+info: 2026-06-20 17:17:15.8674975 +08:00 Saturday L Chat.Server.Worker[0] #11
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:17:15 +08:00
+info: 2026-06-20 17:17:25.8714789 +08:00 Saturday L Chat.Server.Worker[0] #11
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:17:25 +08:00
+info: 2026-06-20 17:17:35.8829743 +08:00 Saturday L Chat.Server.Worker[0] #11
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:17:35 +08:00
+info: 2026-06-20 17:17:45.8928833 +08:00 Saturday L Chat.Server.Worker[0] #11
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:17:45 +08:00
+info: 2026-06-20 17:17:55.9080491 +08:00 Saturday L Chat.Server.Worker[0] #11
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:17:55 +08:00
+info: 2026-06-20 17:18:05.9133229 +08:00 Saturday L Chat.Server.Worker[0] #11
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:18:05 +08:00
+info: 2026-06-20 17:18:15.9158908 +08:00 Saturday L Chat.Server.Worker[0] #11
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:18:15 +08:00
+info: 2026-06-20 17:18:25.9254593 +08:00 Saturday L Chat.Server.Worker[0] #11
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:18:25 +08:00
+info: 2026-06-20 17:18:35.9261523 +08:00 Saturday L Chat.Server.Worker[0] #11
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:18:35 +08:00
+info: 2026-06-20 17:18:45.9410738 +08:00 Saturday L Chat.Server.Worker[0] #11
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:18:45 +08:00
+info: 2026-06-20 17:18:55.9430607 +08:00 Saturday L Chat.Server.Worker[0] #11
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:18:55 +08:00
+info: 2026-06-20 17:19:05.9737268 +08:00 Saturday L Chat.Server.Worker[0] #15
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:19:05 +08:00
+info: 2026-06-20 17:19:15.9771351 +08:00 Saturday L Chat.Server.Worker[0] #15
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:19:15 +08:00
+info: 2026-06-20 17:19:25.9791465 +08:00 Saturday L Chat.Server.Worker[0] #15
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:19:25 +08:00
+info: 2026-06-20 17:19:35.9937675 +08:00 Saturday L Chat.Server.Worker[0] #15
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:19:35 +08:00
+info: 2026-06-20 17:19:46.0061124 +08:00 Saturday L Chat.Server.Worker[0] #15
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:19:46 +08:00
+info: 2026-06-20 17:19:56.0159963 +08:00 Saturday L Chat.Server.Worker[0] #15
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:19:56 +08:00
+info: 2026-06-20 17:20:06.0284096 +08:00 Saturday L Chat.Server.Worker[0] #16
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:20:06 +08:00
+info: 2026-06-20 17:20:16.0403552 +08:00 Saturday L Chat.Server.Worker[0] #16
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:20:16 +08:00
+info: 2026-06-20 17:20:26.0515824 +08:00 Saturday L Chat.Server.Worker[0] #24
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:20:26 +08:00
+info: 2026-06-20 17:20:36.0659057 +08:00 Saturday L Chat.Server.Worker[0] #16
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:20:36 +08:00
+info: 2026-06-20 17:20:46.0671311 +08:00 Saturday L Chat.Server.Worker[0] #24
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:20:46 +08:00
+info: 2026-06-20 17:20:56.0792074 +08:00 Saturday L Chat.Server.Worker[0] #24
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:20:56 +08:00
+info: 2026-06-20 17:21:06.0844155 +08:00 Saturday L Chat.Server.Worker[0] #24
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:21:06 +08:00
+info: 2026-06-20 17:21:16.0928959 +08:00 Saturday L Chat.Server.Worker[0] #24
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:21:16 +08:00
+info: 2026-06-20 17:21:26.1042955 +08:00 Saturday L Chat.Server.Worker[0] #24
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:21:26 +08:00
+info: 2026-06-20 17:21:36.1148276 +08:00 Saturday L Chat.Server.Worker[0] #24
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:21:36 +08:00
+info: 2026-06-20 17:21:46.1222136 +08:00 Saturday L Chat.Server.Worker[0] #24
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:21:46 +08:00
+info: 2026-06-20 17:21:56.1307810 +08:00 Saturday L Chat.Server.Worker[0] #24
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:21:56 +08:00
+info: 2026-06-20 17:22:06.1401087 +08:00 Saturday L Chat.Server.Worker[0] #24
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:22:06 +08:00
+info: 2026-06-20 17:22:16.1529312 +08:00 Saturday L Chat.Server.Worker[0] #16
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:22:16 +08:00
+info: 2026-06-20 17:22:26.1623263 +08:00 Saturday L Chat.Server.Worker[0] #16
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:22:26 +08:00
+info: 2026-06-20 17:22:36.1630185 +08:00 Saturday L Chat.Server.Worker[0] #16
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:22:36 +08:00
+info: 2026-06-20 17:22:46.1714360 +08:00 Saturday L Chat.Server.Worker[0] #16
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:22:46 +08:00
+info: 2026-06-20 17:22:56.1809648 +08:00 Saturday L Chat.Server.Worker[0] #16
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:22:56 +08:00
+info: 2026-06-20 17:23:06.1876860 +08:00 Saturday L Chat.Server.Worker[0] #16
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:23:06 +08:00
+info: 2026-06-20 17:23:16.2001982 +08:00 Saturday L Chat.Server.Worker[0] #16
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:23:16 +08:00
+info: 2026-06-20 17:23:26.2046876 +08:00 Saturday L Chat.Server.Worker[0] #16
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:23:26 +08:00
+info: 2026-06-20 17:23:36.2070277 +08:00 Saturday L Chat.Server.Worker[0] #16
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:23:36 +08:00
+info: 2026-06-20 17:23:46.2108577 +08:00 Saturday L Chat.Server.Worker[0] #16
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:23:46 +08:00
+info: 2026-06-20 17:23:56.2183762 +08:00 Saturday L Chat.Server.Worker[0] #16
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:23:56 +08:00
+info: 2026-06-20 17:24:06.2284852 +08:00 Saturday L Chat.Server.Worker[0] #13
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:24:06 +08:00
+info: 2026-06-20 17:24:16.2428450 +08:00 Saturday L Chat.Server.Worker[0] #13
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:24:16 +08:00
+info: 2026-06-20 17:24:26.2551580 +08:00 Saturday L Chat.Server.Worker[0] #13
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:24:26 +08:00
+info: 2026-06-20 17:24:36.2612380 +08:00 Saturday L Chat.Server.Worker[0] #13
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:24:36 +08:00
+info: 2026-06-20 17:24:46.2683504 +08:00 Saturday L Chat.Server.Worker[0] #13
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:24:46 +08:00
+info: 2026-06-20 17:24:56.2781922 +08:00 Saturday L Chat.Server.Worker[0] #13
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:24:56 +08:00
+info: 2026-06-20 17:25:06.2840972 +08:00 Saturday L Chat.Server.Worker[0] #13
+      [Worker] 运行中 | 在线用户: 1 | 时间: 06/20/2026 17:25:06 +08:00

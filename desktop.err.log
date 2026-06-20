@@ -1,0 +1,8 @@
+Unhandled exception. Avalonia.Markup.Xaml.XamlLoadException: No precompiled XAML found for Chat.Desktop.App, make sure to specify x:Class and include your XAML file as AvaloniaResource
+   at Avalonia.Markup.Xaml.AvaloniaXamlLoader.Load(Object obj)
+   at Chat.Desktop.App.Initialize() in E:\chat1\.NET_Chat\Chat.Desktop\App.axaml.cs:line 34
+   at Avalonia.AppBuilder.SetupUnsafe()
+   at Avalonia.AppBuilder.Setup()
+   at Avalonia.AppBuilder.SetupWithLifetime(IApplicationLifetime lifetime)
+   at Avalonia.ClassicDesktopStyleApplicationLifetimeExtensions.StartWithClassicDesktopLifetime(AppBuilder builder, String[] args, Action`1 lifetimeBuilder)
+   at Chat.Desktop.Program.Main(String[] args) in E:\chat1\.NET_Chat\Chat.Desktop\Program.cs:line 12
